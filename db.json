@@ -178,6 +178,62 @@
       "victim": "Marius Popescu, 42, scriitor și colecționar de manuscrise rare",
       "difficulty": "Mediu",
       "id": "g0RNaJe"
+    },
+    {
+      "title": "Cazul bărbătească la cafenea",
+      "description": "Victimul Andrei Munteanu a fost găsit mort în spatele cafenelei, cu semne de violență. Ancheta indică o posibilă dispută profesională.",
+      "location": "Cafenea 'La Vremea', Str. Lascăr Catargiu 12, București",
+      "victim": "Andrei Munteanu, 45, proprietar al cafenelei",
+      "difficulty": "Usor",
+      "id": "L-R3rcH"
+    },
+    {
+      "title": "Oglinda spartă",
+      "description": "O fată de 28 de ani a fost găsită fără viață în apartamentul său, cu o oglindă spartă pe podea. Investigația indică posibilă violență domestică.",
+      "location": "Apartament 12B, Str. Vasile Alecsandri, București",
+      "victim": "Ana Radu",
+      "difficulty": "Mediu",
+      "id": "nIVI57_"
+    },
+    {
+      "title": "Moartea la Mănăstirea Veche",
+      "description": "O femeie de 45 de ani, Maria Ionescu, a fost găsită deconștientă în biroul său, cu o găleată spartă și sânge pe podea. Cazul este considerat ușor, dar necesită o analiză atentă a probelor.",
+      "location": "Mănăstirea Veche, periferia Bucureștiului",
+      "victim": "Maria Ionescu",
+      "difficulty": "Usor",
+      "id": "yRH6M30"
+    },
+    {
+      "title": "Cursa de la Pădurea de Argint",
+      "description": "Un ghid local, Ionuț Popescu, a fost găsit mort în apropierea unui râu din Pădurea de Argint. În urma investigațiilor, se suspectează că a fost ucis din motive personale.",
+      "location": "Pădurea de Argint, România",
+      "victim": "Ionuț Popescu",
+      "difficulty": "Usor",
+      "id": "_s9aLkf"
+    },
+    {
+      "title": "Moartea misterioasă a lui Andrei Popescu",
+      "description": "Andrei Popescu, proprietarul restaurantului \"La Micul Gust\", a fost găsit mort în bucătărie la ora 20:45. Mărturisirea suspectelor și probele colectate duc la un suspect clar.",
+      "location": "Restaurant \"La Micul Gust\", București",
+      "victim": "Andrei Popescu, 45 ani, proprietar de restaurant",
+      "difficulty": "Usor",
+      "id": "N3EyWJY"
+    },
+    {
+      "title": "Cazul Bătrânului din Piața Mare",
+      "description": "Un bătrân a fost găsit mort în parc, cu un obiect de la un joc de șah.",
+      "location": "Piața Mare, București",
+      "victim": "Ion Popescu, 78, pensionar",
+      "difficulty": "Usor",
+      "id": "P6Vkda5"
+    },
+    {
+      "title": "Misterul în cafenea",
+      "description": "Un client a dispărut în cafeneaua \"Căpșuna\" după ce a semnalat o dispută cu un alt client. Autoritățile au investigat și au identificat trei suspecti posibili.",
+      "location": "Cafeneaua \"Căpșuna\", București",
+      "victim": "Marius Ionescu, 38 ani, client regulat",
+      "difficulty": "Usor",
+      "id": "wLJ-hS4"
     }
   ],
   "evidence": [
@@ -792,6 +848,223 @@
       "clue": "Identificarea suspectului prin masca.",
       "caseId": "g0RNaJe",
       "id": "3WMeK48"
+    },
+    {
+      "name": "E-mail suspect",
+      "description": "Fotocopia unui e-mail pe care îl trimite așteptând să fie citit",
+      "clue": "E-mailul conține amenințări și o cerere de plată",
+      "caseId": "L-R3rcH",
+      "id": "FarDZu-"
+    },
+    {
+      "name": "Pătură de catifea",
+      "description": "Pătură de catifea roșie, găsită în spatele cafenelei, cu urme de sânge",
+      "clue": "Sângele nu corespunde tipului de sânge al victimei, indicând altă persoană",
+      "caseId": "L-R3rcH",
+      "id": "Rp7L-Vl"
+    },
+    {
+      "name": "Bile de șah",
+      "description": "Bile de șah cu pete de sânge, pe masa din spate",
+      "clue": "Sângele este de tipul victimei",
+      "caseId": "L-R3rcH",
+      "id": "u-0u-jX"
+    },
+    {
+      "name": "Căciulă de pânză",
+      "description": "Căciulă de pânză găsită pe podea, cu pete de albastru",
+      "clue": "Căciula este de mărimea unei mâini de la suspectul 3",
+      "caseId": "L-R3rcH",
+      "id": "ncsey22"
+    },
+    {
+      "name": "Fotografie de la cameră de supraveghere",
+      "description": "Imagini de la camera de supraveghere, arătând o siluetă în fereastră",
+      "clue": "Silhouette matches suspect 2's height",
+      "caseId": "L-R3rcH",
+      "id": "ZK3cvOl"
+    },
+    {
+      "name": "Cărți de joc",
+      "description": "Un pachet de cărți de joc răspândit pe podea",
+      "clue": "carta asul de inima lipsă",
+      "caseId": "nIVI57_",
+      "id": "d4Rf4BI"
+    },
+    {
+      "name": "Oglinda spartă",
+      "description": "O oglindă de 1,5 m^2 spartă în patru bucăți",
+      "clue": "amprente de deget de la mâna stângă",
+      "caseId": "nIVI57_",
+      "id": "g7XUt8n"
+    },
+    {
+      "name": "Fotografie",
+      "description": "O fotografie a victimei cu un bărbat necunoscut",
+      "clue": "prăbușire de vopsea pe marginea fotografiei",
+      "caseId": "nIVI57_",
+      "id": "gbdv4ba"
+    },
+    {
+      "name": "Jurnal",
+      "description": "Jurnalul personal al victimei",
+      "clue": "un rând de la 12/03/2024: \"Mă simt urmărită\"",
+      "caseId": "nIVI57_",
+      "id": "44uNO_T"
+    },
+    {
+      "name": "Amprenta de la birou",
+      "description": "Amprentă de la mână dublă pe birou, în zona de la tastatură",
+      "clue": "Poate fi comparată cu amprentele suspectilor",
+      "caseId": "yRH6M30",
+      "id": "ThY0eDy"
+    },
+    {
+      "name": "Găleată spartă",
+      "description": "Părțile de ceramică de pe podea, cu urme de sânge",
+      "clue": "Indică un atac violent în birou",
+      "caseId": "yRH6M30",
+      "id": "PfsKaWE"
+    },
+    {
+      "name": "Mostră de sânge",
+      "description": "Mostră de sânge tip O, găsită pe podea",
+      "clue": "Poate fi comparată cu sângele suspectilor",
+      "caseId": "yRH6M30",
+      "id": "F5L0gNa"
+    },
+    {
+      "name": "Părticica de paine pe podea",
+      "description": "Părticică de paine în zona de scaun",
+      "clue": "Poate indica prezența unui alibi în aceeași zonă",
+      "caseId": "yRH6M30",
+      "id": "f9-6z6_"
+    },
+    {
+      "name": "Înregistrare telefonică",
+      "description": "Înregistrare a convorbirilor telefonice ale Maria cu nepotul, la ora 20:00",
+      "clue": "Confirmă că Maria a vorbit cu nepotul la acea oră",
+      "caseId": "yRH6M30",
+      "id": "dzM6HKf"
+    },
+    {
+      "name": "Păluri de paie",
+      "description": "Păluri de paie cu urme de apă și pietre, găsite în râu.",
+      "clue": "Pot indica prezența unei persoane care a scos pânza în râu.",
+      "caseId": "_s9aLkf",
+      "id": "8ioyyB6"
+    },
+    {
+      "name": "Cuțit",
+      "description": "Un cuțit de bucătărie cu urme de sânge, găsit în apropiere de corp.",
+      "clue": "Poate fi folosit ca armă.",
+      "caseId": "_s9aLkf",
+      "id": "lYceHjd"
+    },
+    {
+      "name": "Înregistrare audio",
+      "description": "Un fișier audio înregistrat de sistemul de securitate al cabanei.",
+      "clue": "Înregistră o voce familiară și un zgomot de apă.",
+      "caseId": "_s9aLkf",
+      "id": "xTzjf8t"
+    },
+    {
+      "name": "Date GPS",
+      "description": "Traiectoria GPS a telefonului victimă, arătând un traseu abrupt spre râu.",
+      "clue": "Arată direcția exactă în care s-a deplasat.",
+      "caseId": "_s9aLkf",
+      "id": "Jj4p2iL"
+    },
+    {
+      "name": "Urme de pași",
+      "description": "Urme de pași de la fereastra deschisă spre bucătărie",
+      "clue": "Persoană neagră, potențial intrus",
+      "caseId": "N3EyWJY",
+      "id": "PAVzCj-"
+    },
+    {
+      "name": "Cutie de vin ruptă",
+      "description": "O cutie de vin roșu spartă pe podea",
+      "clue": "Vinul ar putea fi toxic",
+      "caseId": "N3EyWJY",
+      "id": "rFDl5O1"
+    },
+    {
+      "name": "Înregistrare audio",
+      "description": "Înregistrare de la cameră cu o voce ciudată la 20:15",
+      "clue": "Vocea nu este recunoscută",
+      "caseId": "N3EyWJY",
+      "id": "M-uy1th"
+    },
+    {
+      "name": "Mărturisirea angajatului",
+      "description": "Angajatul de bucătărie a mărturisit că a lăsat vinul pe masă",
+      "clue": "Suspectul ar putea fi implicat",
+      "caseId": "N3EyWJY",
+      "id": "q7sqRbG"
+    },
+    {
+      "name": "Gheață de la frigider",
+      "description": "Gheață cu urme de apă pe podea",
+      "clue": "Posibilă manipulare a temperaturii",
+      "caseId": "N3EyWJY",
+      "id": "9lJenl-"
+    },
+    {
+      "name": "Pătură de șah",
+      "description": "Pătură de șah spartă, cu pete de sânge",
+      "clue": "Semne de lovitură de cuțit",
+      "caseId": "P6Vkda5",
+      "id": "DWh6mvP"
+    },
+    {
+      "name": "Fotografie",
+      "description": "Fotografie de pe telefonul victimei cu o femeie",
+      "clue": "Femeia pare să fie Maria Ionescu",
+      "caseId": "P6Vkda5",
+      "id": "aFMq2E8"
+    },
+    {
+      "name": "Părți de metal",
+      "description": "Părți de metal găsite lângă corp",
+      "clue": "Sunt componente ale unui cuțit de șah",
+      "caseId": "P6Vkda5",
+      "id": "HDB-tRa"
+    },
+    {
+      "name": "Jurnal",
+      "description": "Jurnalul bătrânului cu note privind conflictul cu vecinii",
+      "clue": "Note despre Andrei",
+      "caseId": "P6Vkda5",
+      "id": "S-xiGZN"
+    },
+    {
+      "name": "Pălărie pierdută",
+      "description": "O pălărie de piele maro, cu logo-ul cafenelei, găsită în dulapul de la birou",
+      "clue": "Pălăria aparține lui Andrei",
+      "caseId": "wLJ-hS4",
+      "id": "8cEbXss"
+    },
+    {
+      "name": "Fotografie de la cameră video",
+      "description": "Înregistrare a unei fotografii cu Marius și un bărbat discutând în zona de la masa 12",
+      "clue": "Identifică bărbatul ca fiind \"Andrei\"",
+      "caseId": "wLJ-hS4",
+      "id": "Kyhk4tb"
+    },
+    {
+      "name": "Mesaj pe telefon",
+      "description": "Mesaj de la Marius către un contact numit \"Eugen\" cu conținutul \"Sunt în pericol\"",
+      "clue": "Eugen este suspectul 3",
+      "caseId": "wLJ-hS4",
+      "id": "qBmDfHN"
+    },
+    {
+      "name": "Butoane de la masa 12",
+      "description": "Butoane de la masa 12, cu urme de sânge",
+      "clue": "Sângele aparține lui Marius",
+      "caseId": "wLJ-hS4",
+      "id": "pxVLQhh"
     }
   ],
   "suspects": [
@@ -801,7 +1074,9 @@
       "name": "Edward Blackwood",
       "description": "Fratele victimei. Avea conflicte financiare cu aceasta.",
       "alibi": "Susține că se afla în grădină.",
-      "statement": "Recunoaște că a avut o dispută legată de moștenire, dar susține că a ieșit în grădină să ia aer și nu a mai atins clanța biroului."
+      "statement": "Recunoaște că a avut o dispută legată de moștenire, dar susține că a ieșit în grădină să ia aer și nu a mai atins clanța biroului.",
+      "personality": "Orgolios, defensiv și calculat.",
+      "speech": "Vorbește ferm, elegant și controlat."
     },
     {
       "id": "2",
@@ -809,7 +1084,9 @@
       "name": "Sarah Collins",
       "description": "Secretara victimei. Cunoștea programul acesteia.",
       "alibi": "Susține că era în bucătărie.",
-      "statement": "Afirmă că a pregătit un ceai în bucătărie după ora 20:00 și jură că nu a intrat deloc în biroul lui Richard în acea seară."
+      "statement": "Afirmă că a pregătit un ceai în bucătărie după ora 20:00 și jură că nu a intrat deloc în biroul lui Richard în acea seară.",
+      "personality": "Politicoasă, neliniștită și precaută.",
+      "speech": "Vorbește politicos, uneori ezitant."
     },
     {
       "id": "3",
@@ -817,7 +1094,9 @@
       "name": "James Wilson",
       "description": "Majordomul conacului. Avea acces în toate camerele.",
       "alibi": "Susține că era în camera personală.",
-      "statement": "Declară că a fost mereu loial familiei și susține că nu a avut niciodată vreun conflict ascuns sau motiv să îl șantajeze pe stăpân."
+      "statement": "Declară că a fost mereu loial familiei și susține că nu a avut niciodată vreun conflict ascuns sau motiv să îl șantajeze pe stăpân.",
+      "personality": "Rezervat, formal și aparent loial.",
+      "speech": "Folosește un limbaj respectuos și formal."
     },
     {
       "id": "4",
@@ -825,7 +1104,9 @@
       "name": "Elena Vance",
       "description": "Pasageră din compartimentul alăturat. Părea agitată la îmbarcare.",
       "alibi": "Susține că nu a părăsit compartimentul toată noaptea.",
-      "statement": "Susține că a citit în compartiment toată noaptea și că nu îl cunoaște pe Thomas Miller, negând orice legătură cu biletul lui."
+      "statement": "Susține că a citit în compartiment toată noaptea și că nu îl cunoaște pe Thomas Miller, negând orice legătură cu biletul lui.",
+      "personality": "Emotivă, agitată și evazivă.",
+      "speech": "Răspunde ezitant și uneori defensiv."
     },
     {
       "id": "5",
@@ -833,7 +1114,9 @@
       "name": "Victor Marin",
       "description": "Controlorul trenului de noapte.",
       "alibi": "Susține că a dormit între orele 01:00 și 03:00.",
-      "statement": "Spune că era epuizat după două ture consecutive, că a adormit în cabina de serviciu la 01:00 și nu a auzit niciun zgomot pe culoar."
+      "statement": "Spune că era epuizat după două ture consecutive, că a adormit în cabina de serviciu la 01:00 și nu a auzit niciun zgomot pe culoar.",
+      "personality": "Obosit, iritabil și direct.",
+      "speech": "Folosește propoziții scurte și directe."
     },
     {
       "id": "6",
@@ -841,7 +1124,9 @@
       "name": "Arthur Doyle",
       "description": "Partener de afaceri al victimei, aflat în același vagon.",
       "alibi": "Susține că a stat în vagonul-restaurant până la închidere.",
-      "statement": "Recunoaște că avea datorii față de Thomas, dar afirmă că a băut o cafea în vagonul-restaurant și nu a știut de niciun plan de plecare."
+      "statement": "Recunoaște că avea datorii față de Thomas, dar afirmă că a băut o cafea în vagonul-restaurant și nu a știut de niciun plan de plecare.",
+      "personality": "Carismatic, diplomatic și calculat.",
+      "speech": "Vorbește calm și încearcă să controleze discuția."
     },
     {
       "id": "7",
@@ -849,7 +1134,9 @@
       "name": "Arthur Pendelton",
       "description": "Curatorul galeriei. Cunoștea toate codurile de securitate.",
       "alibi": "Susține că a plecat spre casă la ora 21:30.",
-      "statement": "Jură că a părăsit clădirea la 21:30 exact, că nu a mai revenit în galerie și că nimeni altcineva nu ar fi trebuit să îi folosească codul."
+      "statement": "Jură că a părăsit clădirea la 21:30 exact, că nu a mai revenit în galerie și că nimeni altcineva nu ar fi trebuit să îi folosească codul.",
+      "personality": "Intelectual, arogant și meticulos.",
+      "speech": "Vorbește precis, sofisticat și superior."
     },
     {
       "id": "8",
@@ -857,7 +1144,9 @@
       "name": "Luca Moretti",
       "description": "Ospătar la recepția privată.",
       "alibi": "Susține că nu a intrat deloc în sala principală.",
-      "statement": "Afirmă că a servit băuturi doar în holul de la intrare și că nu a trecut niciodată pragul sălii în care era expus tabloul."
+      "statement": "Afirmă că a servit băuturi doar în holul de la intrare și că nu a trecut niciodată pragul sălii în care era expus tabloul.",
+      "personality": "Nervos, impulsiv și nesigur.",
+      "speech": "Vorbește informal și uneori ezitant."
     },
     {
       "id": "9",
@@ -865,7 +1154,9 @@
       "name": "George Vasile",
       "description": "Agentul de pază de serviciu în noaptea jafului.",
       "alibi": "Susține că patrula la etajul superior.",
-      "statement": "Spune că era la etaj în momentul jafului și că este strâmtorat de bani, motiv pentru care a evitat să discute despre situația lui financiară."
+      "statement": "Spune că era la etaj în momentul jafului și că este strâmtorat de bani, motiv pentru care a evitat să discute despre situația lui financiară.",
+      "personality": "Serios, rigid și defensiv.",
+      "speech": "Răspunde scurt, ferm și profesional."
     },
     {
       "name": "Maria Popescu",
@@ -874,7 +1165,9 @@
       "statement": "Nu am știut ce a întâmplat",
       "memorie": "A văzut soțul în noapte, dar nu l-a văzut moarte",
       "caseId": "G020zos",
-      "id": "kF76R0b"
+      "id": "kF76R0b",
+      "personality": "Calmă, loială și obișnuită să aibă controlul.",
+      "speech": "Vorbește calm, cu o autoritate blândă."
     },
     {
       "name": "Ana Popa",
@@ -883,7 +1176,9 @@
       "statement": "Nu am văzut nimic suspect",
       "memorie": "Își amintește că a auzit un zgomot ciudat în noaptea respectivă.",
       "caseId": "2vNOnMy",
-      "id": "YIjs9yt"
+      "id": "YIjs9yt",
+      "personality": "Agitată, bârfiță și ușor nervoasă.",
+      "speech": "Vorbește repede, cu multe detalii."
     },
     {
       "name": "Ionel Ionescu",
@@ -892,7 +1187,9 @@
       "statement": "Nu am avut nimic de făcut cu camera de supraveghere",
       "memorie": "Își amintește că Maria a vorbit despre problemele sale cu camera.",
       "caseId": "2vNOnMy",
-      "id": "0iC5_uf"
+      "id": "0iC5_uf",
+      "personality": "Relaxat, sportiv și glumeț.",
+      "speech": "Vorbește lejer, cu umor."
     },
     {
       "name": "Gheorghe Vasilescu",
@@ -901,7 +1198,9 @@
       "statement": "Nu am avut acces la camera de supraveghere",
       "memorie": "Își amintește că a văzut o minge de tenis pe birou.",
       "caseId": "2vNOnMy",
-      "id": "TNa77U7"
+      "id": "TNa77U7",
+      "personality": "Prudent, calculat și evaziv.",
+      "speech": "Vorbește precaut, măsoară fiecare cuvânt."
     },
     {
       "name": "Maria Ionescu",
@@ -910,7 +1209,9 @@
       "statement": "Nu am văzut pe nimeni",
       "memorie": "Sunt mereu punctuală, nu am știut nimic",
       "caseId": "52nO6lA",
-      "id": "d6uye_7"
+      "id": "d6uye_7",
+      "personality": "Rece, defensivă și ranchiunoasă.",
+      "speech": "Vorbește tăios, cu resentiment."
     },
     {
       "name": "Alexandru Dobre",
@@ -919,7 +1220,9 @@
       "statement": "Nu am avut nimic de spus",
       "memorie": "Am fost în conferință, nu am știut nimic",
       "caseId": "52nO6lA",
-      "id": "0qQI8St"
+      "id": "0qQI8St",
+      "personality": "Tăcut, ostil și defensiv.",
+      "speech": "Răspunde scurt și monosilabic."
     },
     {
       "name": "George Marinescu",
@@ -928,7 +1231,9 @@
       "statement": "Am fost în pariu, nu am avut legătură",
       "memorie": "Mă bucur că am petrecut timpul, nu am știut nimic",
       "caseId": "52nO6lA",
-      "id": "XKHVlz1"
+      "id": "XKHVlz1",
+      "personality": "Sociabil, relaxat și puțin iresponsabil.",
+      "speech": "Vorbește informal, cu entuziasm."
     },
     {
       "name": "Maria Vasile",
@@ -937,7 +1242,9 @@
       "statement": "Nu am văzut nimic suspect",
       "memorie": "Am avut o discuție cu Elena despre drumul de pe 14:00",
       "caseId": "VoyYuyv",
-      "id": "YTIZUp7"
+      "id": "YTIZUp7",
+      "personality": "Tânără, curioasă și cooperantă.",
+      "speech": "Vorbește deschis și prietenos."
     },
     {
       "name": "Adrian Ionescu",
@@ -946,7 +1253,9 @@
       "statement": "Nu am avut niciun motiv să-i fac rău lui Elena",
       "memorie": "Îmi amintesc că am văzut-o pe Elena în grup până la 13:45",
       "caseId": "VoyYuyv",
-      "id": "bmv65eQ"
+      "id": "bmv65eQ",
+      "personality": "Autoritar, disciplinat și nerăbdător.",
+      "speech": "Vorbește ferm, cu ton de comandă."
     },
     {
       "name": "Andrei Petrescu",
@@ -955,7 +1264,9 @@
       "statement": "Nu am avut contact cu Elena",
       "memorie": "Nu am văzut nimic neobișnuit",
       "caseId": "VoyYuyv",
-      "id": "tOWLBS_"
+      "id": "tOWLBS_",
+      "personality": "Taciturn, singuratic și bănuitor.",
+      "speech": "Vorbește rar, cu propoziții scurte."
     },
     {
       "name": "Mihai Ionescu",
@@ -964,7 +1275,9 @@
       "statement": "Nu am avut niciodată o ceartă cu Andrei, am fost în biroul de contabilitate.",
       "memorie": "Înseamnă că a fost prezent la birou, dar nu în zona directorului.",
       "caseId": "JqMwMjo",
-      "id": "GTI3Lxp"
+      "id": "GTI3Lxp",
+      "personality": "Nervos, defensiv și exact.",
+      "speech": "Vorbește precis, dar tensionat."
     },
     {
       "name": "Elena Popescu",
@@ -973,7 +1286,9 @@
       "statement": "Nu am fost la birou, am fost la întâlnire.",
       "memorie": "A avut acces la toate documentele lui Andrei.",
       "caseId": "JqMwMjo",
-      "id": "QJV1hbh"
+      "id": "QJV1hbh",
+      "personality": "Elegantă, politicoasă și rezervată.",
+      "speech": "Vorbește rafinat și controlat."
     },
     {
       "name": "Dragoș Marin",
@@ -982,7 +1297,9 @@
       "statement": "Nu am văzut nimeni la birou, am fost ocupat la conferință.",
       "memorie": "Conferința a avut loc în zona hotelului, iar la birou nu a fost nimeni.",
       "caseId": "JqMwMjo",
-      "id": "dfMsU0S"
+      "id": "dfMsU0S",
+      "personality": "Analitic, detașat și metodic.",
+      "speech": "Vorbește tehnic și structurat."
     },
     {
       "name": "Marina Popescu",
@@ -991,7 +1308,9 @@
       "statement": "Nu am scos lumină, am verificat doar decorul.",
       "memorie": "Nu a observat nimeni să scoată lumină.",
       "caseId": "NaFOEjl",
-      "id": "ngzAmEL"
+      "id": "ngzAmEL",
+      "personality": "Organizată, amabilă și atentă la detalii.",
+      "speech": "Vorbește clar și profesoral."
     },
     {
       "name": "Marin Ionescu",
@@ -1000,7 +1319,9 @@
       "statement": "Nu am văzut nimeni",
       "memorie": "Nu am văzut nimeni.",
       "caseId": "F66T4FY",
-      "id": "1A6vwvF"
+      "id": "1A6vwvF",
+      "personality": "Aventuros, relaxat și neconvențional.",
+      "speech": "Vorbește liber, cu entuziasm."
     },
     {
       "name": "Andrei Dumitru",
@@ -1009,7 +1330,9 @@
       "statement": "Nu mă cunosc cu Ion.",
       "memorie": "Am văzut un om cu mănuși.",
       "caseId": "F66T4FY",
-      "id": "9DvWeji"
+      "id": "9DvWeji",
+      "personality": "Ranchios, defensiv și suspicios.",
+      "speech": "Vorbește cu amărăciune."
     },
     {
       "name": "Elena Radu",
@@ -1018,7 +1341,9 @@
       "statement": "Nu am sălbădit",
       "memorie": "Mă simt nevinovată.",
       "caseId": "F66T4FY",
-      "id": "8s53Mes"
+      "id": "8s53Mes",
+      "personality": "Blândă, emotivă și vulnerabilă.",
+      "speech": "Vorbește cu voce tremurată."
     },
     {
       "name": "Ion Popescu",
@@ -1027,7 +1352,9 @@
       "statement": "Nu a văzut nimeni și susține că a lucrat la documente",
       "memorie": "Își amintește că a văzut o pălărie de puf pe biroul său, dar nu a spus nimic",
       "caseId": "nc1ZNhN",
-      "id": "pC6c3Pe"
+      "id": "pC6c3Pe",
+      "personality": "Metodic, tăcut și studios.",
+      "speech": "Vorbește calm, cu precizie."
     },
     {
       "name": "Elena Radu",
@@ -1036,7 +1363,9 @@
       "statement": "A spus că a ajuns târziu și că a rămas în bibliotecă pentru a studia",
       "memorie": "Își amintește că a văzut o fotografie cu o mână în mătase în zona de lectură",
       "caseId": "nc1ZNhN",
-      "id": "iv4-Q8W"
+      "id": "iv4-Q8W",
+      "personality": "Nerăbdătoare, sinceră și puțin naivă.",
+      "speech": "Vorbește rapid și candid."
     },
     {
       "name": "Adrian Dumitrescu",
@@ -1045,7 +1374,9 @@
       "statement": "Nu a avut legătură cu biblioteca în acea noapte",
       "memorie": "Își amintește că a văzut o frunză de carte deteriorată pe podea, dar a ignorat-o",
       "caseId": "nc1ZNhN",
-      "id": "OnFhy0e"
+      "id": "OnFhy0e",
+      "personality": "Indiferent, evaziv și dezinteresat.",
+      "speech": "Vorbește apatic, monosilabic."
     },
     {
       "name": "Vasile Marin",
@@ -1054,7 +1385,9 @@
       "statement": "Am fost în oraș",
       "memorie": "A văzut suspectul la petrecere",
       "caseId": "vo1vPme",
-      "id": "qZU6Ac3"
+      "id": "qZU6Ac3",
+      "personality": "Răutăcios, defensiv și resentimentar.",
+      "speech": "Vorbește sarcastic."
     },
     {
       "name": "Ion Popescu",
@@ -1063,7 +1396,9 @@
       "statement": "Nu am avut nicio legătură cu ea",
       "memorie": "A auzit strigăte",
       "caseId": "vo1vPme",
-      "id": "iJiOdOo"
+      "id": "iJiOdOo",
+      "personality": "Agresiv, defensiv și impulsiv.",
+      "speech": "Vorbește ridicând tonul."
     },
     {
       "name": "Ana Georgescu",
@@ -1072,7 +1407,9 @@
       "statement": "Am dormit",
       "memorie": "A văzut-o la petrecere",
       "caseId": "vo1vPme",
-      "id": "YqYyq8q"
+      "id": "YqYyq8q",
+      "personality": "Geloasă, evazivă și defensivă.",
+      "speech": "Vorbește cu subtext, ocolit."
     },
     {
       "name": "Ionel Gheorghe",
@@ -1081,7 +1418,9 @@
       "statement": "Nu am fost în biblioteca. Am plimbat câinele.",
       "memorie": "Am mers pe drum spre munte, câinele a latit.",
       "caseId": "Q3fUYPU",
-      "id": "DYcUw1u"
+      "id": "DYcUw1u",
+      "personality": "Nervos, evaziv și tineresc.",
+      "speech": "Vorbește ezitant, cu inflexiuni tinere."
     },
     {
       "name": "Maria Ionescu",
@@ -1090,7 +1429,9 @@
       "statement": "„Nu am avut niciun motiv să fac ceva rău. Am fost întotdeauna loială",
       "memorie": "Nu se aminteste de numarul telefonic menționat în înregistrare",
       "caseId": "i7wyi9g",
-      "id": "QrAImlD"
+      "id": "QrAImlD",
+      "personality": "Loială, calmă și politicoasă.",
+      "speech": "Vorbește respectuos și stabil."
     },
     {
       "name": "Vasile Dumitrescu",
@@ -1099,7 +1440,9 @@
       "statement": "Nu am avut timp să vin",
       "memorie": "Am auzit zgomote de la bibliotecă",
       "caseId": "uv7gvQ1",
-      "id": "FTR4Xex"
+      "id": "FTR4Xex",
+      "personality": "Ranchios, suspicios și defensiv.",
+      "speech": "Vorbește cu frustrare."
     },
     {
       "name": "Andrei Ionescu",
@@ -1108,7 +1451,9 @@
       "statement": "Nu am avut niciun motiv să-i fac rău",
       "memorie": "Am observat o umbră în sala de lectură",
       "caseId": "uv7gvQ1",
-      "id": "qqSuU4e"
+      "id": "qqSuU4e",
+      "personality": "Blând, studios și cooperant.",
+      "speech": "Vorbește politicos și detaliat."
     },
     {
       "name": "Maria Georgescu",
@@ -1117,7 +1462,9 @@
       "statement": "Nu am știut de nicio conflict",
       "memorie": "Am văzut o persoană cu o geantă neagră",
       "caseId": "uv7gvQ1",
-      "id": "L9blwa4"
+      "id": "L9blwa4",
+      "personality": "Combativă, directă și temperamentală.",
+      "speech": "Vorbește apăsat, cu emfază."
     },
     {
       "name": "Ionel Ionescu",
@@ -1126,7 +1473,9 @@
       "statement": "\"Nu am luat nimic, am fost în spate cu cafeaua\"",
       "memorie": "\"Am fost la cafenea tot timpul, nu am văzut nimic neobișnuit\"",
       "caseId": "38ftFct",
-      "id": "8-NHEpg"
+      "id": "8-NHEpg",
+      "personality": "Prietenos, relaxat și cooperant.",
+      "speech": "Vorbește cald și lejer."
     },
     {
       "name": "Elena Radu",
@@ -1135,7 +1484,9 @@
       "statement": "\"Nu am văzut nimic, cred că Maria a uitat portofelul\"",
       "memorie": "\"Am uitat portofelul, dar nu cred că l-am luat pe altcineva\"",
       "caseId": "38ftFct",
-      "id": "ByW67eh"
+      "id": "ByW67eh",
+      "personality": "Indiferentă, sinceră și relaxată.",
+      "speech": "Vorbește simplu, fără ocolișuri."
     },
     {
       "name": "Andrei Munteanu",
@@ -1144,7 +1495,9 @@
       "statement": "\"Nu am avut acces la cafenea în timpul acelei ore\"",
       "memorie": "\"Am fost la birou, nu am intrat în cafenea\"",
       "caseId": "38ftFct",
-      "id": "zIaCX3S"
+      "id": "zIaCX3S",
+      "personality": "Afacerist, controlat și evaziv.",
+      "speech": "Vorbește diplomatic, măsurat."
     },
     {
       "name": "Andrei Ionescu",
@@ -1153,7 +1506,9 @@
       "statement": "Nu am avut nimic de spus",
       "memorie": "Se amână, am fost la birou",
       "caseId": "2QMAnbL",
-      "id": "rIi2OES"
+      "id": "rIi2OES",
+      "personality": "Tăcut, evaziv și defensiv.",
+      "speech": "Răspunde minim."
     },
     {
       "name": "Mihai Rădulescu",
@@ -1162,7 +1517,9 @@
       "statement": "Nu am văzut nimic",
       "memorie": "Nu am avut timp",
       "caseId": "2QMAnbL",
-      "id": "nyWDzq2"
+      "id": "nyWDzq2",
+      "personality": "Rezervat, prudent și necooperant.",
+      "speech": "Vorbește scurt, evită subiectul."
     },
     {
       "name": "Vasile Dumitrescu",
@@ -1171,7 +1528,9 @@
       "statement": "Nu am fost în zonă",
       "memorie": "Am luat o pauză la 19:00",
       "caseId": "2QMAnbL",
-      "id": "Efpzq0f"
+      "id": "Efpzq0f",
+      "personality": "Muncitoresc, direct și obosit.",
+      "speech": "Vorbește simplu și practic."
     },
     {
       "name": "Ion Ionescu",
@@ -1180,7 +1539,171 @@
       "statement": "Nu am niciun motiv să fure manuscrisul.",
       "memorie": "Am văzut-o pe Marius la biserică, dar nu am interacționat cu el.",
       "caseId": "g0RNaJe",
-      "id": "8OovLEE"
+      "id": "8OovLEE",
+      "personality": "Carismatic, manipulator și sigur pe sine.",
+      "speech": "Vorbește fluent, cu farmec calculat."
+    },
+    {
+      "name": "Marius Vasile",
+      "description": "Angajat la cafenea, 30 de ani, cunoscut pentru dispută cu proprietarul",
+      "alibi": "A fost în biroul de contabilitate tot timpul incidentului",
+      "statement": "Nu am știut de nicio ceartă",
+      "memorie": "A văzut un alt om în spatele cafenelei",
+      "caseId": "L-R3rcH",
+      "id": "oAOSAdf",
+      "personality": "Orgolios, defensiv și ușor irascibil.",
+      "speech": "Vorbește tăios, cu propoziții scurte și defensive."
+    },
+    {
+      "name": "Ioana Radu",
+      "description": "Clientă frecventă, 28, a avut o dispută publică cu proprietarul",
+      "alibi": "Se aflau în sala de jocuri de șah",
+      "statement": "Nu am avut nimic de spus",
+      "memorie": "Am văzut un om cu pătură roșie",
+      "caseId": "L-R3rcH",
+      "id": "AoR_f9k",
+      "personality": "Tăcută, precaută și ușor ostilă.",
+      "speech": "Răspunde monosilabic, așa-zis fără chef."
+    },
+    {
+      "name": "Alexandru Popescu",
+      "description": "Vizitator ocazional, 40, cunoscut pentru comportament agresiv",
+      "alibi": "Se aflau în parc",
+      "statement": "Nu am fost acolo",
+      "memorie": "Am auzit un argument",
+      "caseId": "L-R3rcH",
+      "id": "m4Z8TAp",
+      "personality": "Agresiv, impulsiv și nesigur.",
+      "speech": "Vorbește ridicând tonul, apoi se retrage."
+    },
+    {
+      "name": "Maria Ionescu",
+      "description": "Vecină de 35 de ani, cunoscută pentru relația tensionată cu victima",
+      "alibi": "În casa ei cu vecinul, așteptând să se termine o întâlnire telefonică",
+      "statement": "Nu am avut nimic de-a face cu moartea ei",
+      "memorie": "Am văzut-o în noaptea aceea, dar nu am știut ce s-a întâmplat",
+      "caseId": "nIVI57_",
+      "id": "OxRCqym",
+      "personality": "Rece, tensionată și defensivă.",
+      "speech": "Vorbește sec, cu resentiment abia ascuns."
+    },
+    {
+      "name": "Andrei Popescu",
+      "description": "Angajat la o firmă de contabilitate, prieten de mult timp al victimei",
+      "alibi": "La birou, în întâlnirea cu clientul, documente semnate",
+      "statement": "Nu pot să fiu implicat în asta, am fost la birou",
+      "memorie": "Am fost în birou până la 17:00, nu am știut de nicio dispută",
+      "caseId": "nIVI57_",
+      "id": "lQPQe5o",
+      "personality": "Nervos, loial și ușor defensiv.",
+      "speech": "Vorbește repede, justificându-se."
+    },
+    {
+      "name": "Elena Dumitru",
+      "description": "Colega de la școală, a avut o ceartă recentă cu victima",
+      "alibi": "În vacanță în Transilvania, la o școală de campionat",
+      "statement": "Nu am niciun motiv să-i fac rău",
+      "memorie": "Am fost în vacanță, nu am fost în București",
+      "caseId": "nIVI57_",
+      "id": "rg-45n7",
+      "personality": "Sinceră, relaxată și cooperantă.",
+      "speech": "Vorbește deschis și prietenos."
+    },
+    {
+      "name": "Adrian Popescu",
+      "description": "Fiul Maria, vârstă 20, student la medicină",
+      "alibi": "A fost la bibliotecă, a avut o bibliotecă de studii, a avut o căutare online pentru 20:15",
+      "statement": "Nu am știut de moarte, nu am fost acolo",
+      "memorie": "Nu-mi amintesc să fiu în casa lui mama",
+      "caseId": "yRH6M30",
+      "id": "_Tto1ki",
+      "personality": "Tânăr, nervos și evaziv.",
+      "speech": "Vorbește ezitant, cu inflexiuni de student."
+    },
+    {
+      "name": "Elena Dumitrescu",
+      "description": "Angajata casei, 38 de ani, cu experiență în curățenie",
+      "alibi": "A fost în bucătărie, pregătind mâncare la 20:30",
+      "statement": "Nu am văzut nimeni, am fost în bucătărie",
+      "memorie": "Mă uită la o cameră de supraveghere, nu am văzut nimeni în birou",
+      "caseId": "yRH6M30",
+      "id": "IaP9vBG",
+      "personality": "Blândă, muncitoare și puțin speriată.",
+      "speech": "Vorbește cu voce joasă, respectuos."
+    },
+    {
+      "name": "Ion Vasile",
+      "description": "Vecinul, 55 de ani, proprietar de oferte de vânzare",
+      "alibi": "A fost la magazin, a cumpărat legume la 21:00",
+      "statement": "Nu am știut nimeni, nu am fost în casa Maria",
+      "memorie": "Am văzut o persoană în garaj, dar nu am știut cine",
+      "caseId": "yRH6M30",
+      "id": "J3rhPr2",
+      "personality": "Prudent, tăcut și ușor bănuitor.",
+      "speech": "Vorbește rar, măsurând cuvintele."
+    },
+    {
+      "name": "Elena Ionescu",
+      "description": "Ex-parteneră a victimă și proprietar de cabană.",
+      "alibi": "Afirma că a stat în cabană până la 22:00 și a fost închiriată pentru o cameră de hotel.",
+      "statement": "Nu a avut nicio problemă cu Ionuț și nu știe de ce ar fi vrea să-l ucidă.",
+      "memorie": "Am avut o ceartă, dar nu am plecat.",
+      "caseId": "_s9aLkf",
+      "id": "sTyNmaB"
+    },
+    {
+      "name": "Victor Marin",
+      "description": "Pescuitor local, cunoscut pentru conflictele cu Ionuț.",
+      "alibi": "A declarat că a pescuit în râu până la 20:00 și a văzut pe Ionuț la 19:30.",
+      "statement": "Nu am făcut nimic rău lui Ionuț. Am văzut-l să se înece în râu.",
+      "memorie": "Am fost pe râu, nu am știut nimic.",
+      "caseId": "_s9aLkf",
+      "id": "ZVyawaY"
+    },
+    {
+      "name": "Vlad Georgescu",
+      "description": "Competiție de afaceri",
+      "alibi": "Acasă",
+      "statement": "Nu am vreo motiv",
+      "memorie": "Am vrut să-l privesc",
+      "caseId": "N3EyWJY",
+      "id": "YXHbrZ_"
+    },
+    {
+      "name": "Maria Ionescu",
+      "description": "Vecină, 45, proprietară de cafenea",
+      "alibi": "A fost în cafenea cu o clientă la 11:00",
+      "statement": "Nu am avut niciun conflict cu bătrânul",
+      "memorie": "Îmi amintesc că a plecat de la cafenea la 11:30",
+      "caseId": "P6Vkda5",
+      "id": "8Cl6SEV"
+    },
+    {
+      "name": "Andrei Popescu",
+      "description": "Angajat la cafenea, 35 ani, responsabil de inventar",
+      "alibi": "Afirma că a fost în birou în timp ce a fost disparutul",
+      "statement": "Nu am văzut nimic ciudat, am verificat doar stocul",
+      "memorie": "Se aminteste că a discutat cu Marius la masa 12",
+      "caseId": "wLJ-hS4",
+      "id": "b2Ttd2r"
+    },
+    {
+      "name": "Eugen Vasile",
+      "description": "Client ocazional, 42 ani, cunoscut pentru disputele sale",
+      "alibi": "Afirma că a plecat din cafenea la ora 18:15",
+      "statement": "Nu am avut niciun conflict cu Marius, eram la telefon",
+      "memorie": "Se aminteste că a primit un mesaj de la Marius la 17:45",
+      "caseId": "wLJ-hS4",
+      "id": "8AIviuA"
+    },
+    {
+      "name": "Iulia Dumitru",
+      "description": "Cercetătoare, 29 ani, vizita la cafenea pentru un interviu",
+      "alibi": "Afirma că a fost în sala de conferințe la 18:00",
+      "statement": "Nu am văzut nimic suspect, am terminat interviul la 17:30",
+      "memorie": "Se aminteste că a văzut Marius discutând cu Andrei",
+      "caseId": "wLJ-hS4",
+      "id": "-esoFQ0"
     }
   ],
   "timeline": [
@@ -1531,6 +2054,132 @@
       "event": "Evidența de la parc este analizată",
       "caseId": "2QMAnbL",
       "id": "ETM4M8g"
+    },
+    {
+      "time": "18:00",
+      "event": "Andrei Munteanu deschide cafeneaua",
+      "caseId": "L-R3rcH",
+      "id": "lHIas1t"
+    },
+    {
+      "time": "18:45",
+      "event": "Argument între Andrei și Ioana Radu în sala de jocuri",
+      "caseId": "L-R3rcH",
+      "id": "aRrns5m"
+    },
+    {
+      "time": "19:15",
+      "event": "Ioana Radu pleacă, iar Andrei rămâne singur",
+      "caseId": "L-R3rcH",
+      "id": "B83xE9e"
+    },
+    {
+      "time": "19:30",
+      "event": "Victimă găsită mortă în spatele cafenelei",
+      "caseId": "L-R3rcH",
+      "id": "HLQxDhk"
+    },
+    {
+      "time": "20:00",
+      "event": "Poliția este chemată",
+      "caseId": "L-R3rcH",
+      "id": "ARaAFdk"
+    },
+    {
+      "time": "20:30",
+      "event": "Investigații încep în spatele cafenelei",
+      "caseId": "L-R3rcH",
+      "id": "sC7xM8_"
+    },
+    {
+      "time": "10:00",
+      "event": "Poliția ajunge la locul faptei",
+      "caseId": "nIVI57_",
+      "id": "au_5Dis"
+    },
+    {
+      "time": "12:00",
+      "event": "Martorul vede suspectul la intrarea în bloc",
+      "caseId": "nIVI57_",
+      "id": "rYazGOb"
+    },
+    {
+      "time": "08:00",
+      "event": "Victima găsită moartă în apartament",
+      "caseId": "nIVI57_",
+      "id": "30cnFxO"
+    },
+    {
+      "time": "14:00",
+      "event": "Suspectul aruncat în arest",
+      "caseId": "nIVI57_",
+      "id": "MKn8dH5"
+    },
+    {
+      "time": "2024-12-01T20:00:00",
+      "event": "Maria a sunat nepotului",
+      "caseId": "yRH6M30",
+      "id": "lMUs_G8"
+    },
+    {
+      "time": "2024-12-01T20:15:00",
+      "event": "Adrian a plecat din casă",
+      "caseId": "yRH6M30",
+      "id": "1ugF82r"
+    },
+    {
+      "time": "2024-12-01T20:30:00",
+      "event": "Elena a intrat în birou",
+      "caseId": "yRH6M30",
+      "id": "WUEaouA"
+    },
+    {
+      "time": "2024-12-01T21:00:00",
+      "event": "Sânge a fost detectat pe podea",
+      "caseId": "yRH6M30",
+      "id": "zcFW_UV"
+    },
+    {
+      "time": "2024-12-01T21:15:00",
+      "event": "Ion a observat fum pe balcon",
+      "caseId": "yRH6M30",
+      "id": "yblKk4n"
+    },
+    {
+      "time": "2024-12-01T22:00:00",
+      "event": "Poliția a sosit la locul stării",
+      "caseId": "yRH6M30",
+      "id": "JFNgm_0"
+    },
+    {
+      "time": "17:30",
+      "event": "Marius intră în cafenea",
+      "caseId": "wLJ-hS4",
+      "id": "B_YMJne"
+    },
+    {
+      "time": "18:10",
+      "event": "Marius dispărut, nu mai este în cafenea",
+      "caseId": "wLJ-hS4",
+      "id": "Y9YDaSI"
+    },
+    {
+      "time": "17:45",
+      "event": "Marius trimite mesajul \"Sunt în pericol\"",
+      "caseId": "wLJ-hS4",
+      "id": "2Sg1u8X"
+    },
+    {
+      "time": "18:00",
+      "event": "Disputa dintre Marius și Andrei la masa 12",
+      "caseId": "wLJ-hS4",
+      "id": "IOHanpo"
+    },
+    {
+      "time": "18:15",
+      "event": "Eugen pleacă din cafenea",
+      "caseId": "wLJ-hS4",
+      "id": "kX3NriY"
     }
   ],
   "scores": []

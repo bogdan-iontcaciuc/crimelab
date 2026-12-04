@@ -476,6 +476,14 @@ function InterrogationSession({ caseId, suspectId }) {
                         {hasConfession ? "MĂRTURISIRE OBȚINUTĂ" : "SUSPECT"}
                     </span>
 
+                    {(suspect.personality || suspect.speech) && (
+                        <div className="interrogation-personality">
+                            <strong>PERSONALITATE</strong>
+                            {suspect.personality && <p>{suspect.personality}</p>}
+                            {suspect.speech && <p className="ip-speech">{suspect.speech}</p>}
+                        </div>
+                    )}
+
                 </div>
 
             </div>
