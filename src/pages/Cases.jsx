@@ -1,213 +1,117 @@
-
-import { useEffect, useMemo, useState } from "react";
-import {
-    Search,
-    FolderOpen,
-    SlidersHorizontal,
-    RefreshCw
-} from "lucide-react";
-
-import CaseCard from "../components/CaseCard";
+import { useState } from "react";
+import { useNavigate } from "react-router-dom";
 import "../styles/cases.css";
 
 const API_URL = import.meta.env.VITE_API_URL || "http://localhost:3001";
+const AI_URL = import.meta.env.VITE_AI_URL || "http://localhost:3002";
 
-function Cases() {
-    const [cazuri, setCazuri] = useState([]);
-    const [cautare, setCautare] = useState("");
-    const [dificultate, setDificultate] = useState("Toate");
-    const [sortare, setSortare] = useState("implicit");
-    const [loading, setLoading] = useState(true);
+export default function Cases() {
+    const navigate = useNavigate();
+    const [loading, setLoading] = useState(false);
     const [error, setError] = useState("");
 
-    useEffect(() => {
-        const controller = new AbortController();
+    async function generate(difficulty) {
+        setLoading(true);
+        setError("");
+        try {
+            const res = await fetch(`${AI_URL}/api/generate-case`, {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ difficulty })
+            });
+            if (!res.ok) throw new Error("Generare eșuată");
+            const data = await res.json();
 
-        async function incarcaCazuri() {
-            try {
-                setLoading(true);
-                setError("");
+            const caseRes = await fetch(`${API_URL}/cases`, {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({
+                    title: data.title,
+                    description: data.description,
+                    location: data.location,
+                    victim: data.victim,
+                    difficulty: data.difficulty || difficulty
+                })
+            });
+            const newCase = await caseRes.json();
+            const caseId = String(newCase.id);
 
-                const response = await fetch(`${API_URL}/cases`, {
-                    signal: controller.signal
-                });
+            await Promise.all([
+                ...data.evidence.map((e) => fetch(`${API_URL}/evidence`, {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ ...e, caseId })
+                })),
+                ...data.suspects.map((s) => fetch(`${API_URL}/suspects`, {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ ...s, caseId })
+                })),
+                ...data.timeline.map((t) => fetch(`${API_URL}/timeline`, {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ ...t, caseId })
+                }))
+            ]);
 
-                if (!response.ok) {
-                    throw new Error("Nu s-au putut încărca dosarele.");
-                }
+            await fetch(`${AI_URL}/api/register-solution`, {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ caseId, solutionSuspectId: data.solutionSuspectId })
+            });
 
-                const data = await response.json();
-
-                if (!Array.isArray(data)) {
-                    throw new Error("Formatul datelor este invalid.");
-                }
-
-                setCazuri(data);
-            } catch (err) {
-                if (err.name !== "AbortError") {
-                    setError(
-                        "Nu putem încărca dosarele. Verifică dacă serverul rulează."
-                    );
-                }
-            } finally {
-                if (!controller.signal.aborted) {
-                    setLoading(false);
-                }
-            }
+            navigate(`/investigation/${caseId}`);
+        } catch (e) {
+            setError("Generarea a eșuat. Verifică serverele.");
+        } finally {
+            setLoading(false);
         }
-
-        incarcaCazuri();
-
-        return () => controller.abort();
-    }, []);
-
-    const cazuriFiltrate = useMemo(() => {
-        const text = cautare.trim().toLocaleLowerCase("ro");
-
-        const rezultat = cazuri.filter((caz) => {
-            const campuri = [
-                caz.title,
-                caz.description,
-                caz.location
-            ]
-                .filter(Boolean)
-                .join(" ")
-                .toLocaleLowerCase("ro");
-
-            const corespundeCautarii = campuri.includes(text);
-
-            const corespundeDificultatii =
-                dificultate === "Toate" ||
-                caz.difficulty === dificultate;
-
-            return corespundeCautarii && corespundeDificultatii;
-        });
-
-        if (sortare === "titlu") {
-            rezultat.sort((a, b) =>
-                a.title.localeCompare(b.title, "ro")
-            );
-        }
-
-        if (sortare === "dificultate") {
-            const ordine = {
-                "Ușor": 1,
-                "Mediu": 2,
-                "Dificil": 3
-            };
-
-            rezultat.sort(
-                (a, b) =>
-                    (ordine[a.difficulty] ?? 99) -
-                    (ordine[b.difficulty] ?? 99)
-            );
-        }
-
-        return rezultat;
-    }, [cazuri, cautare, dificultate, sortare]);
+    }
 
     return (
         <div className="cases-page">
             <div className="cases-container">
-
-                <div className="cases-header">
-                    <div className="cases-eyebrow">
-                        <FolderOpen size={16} />
-                        ARHIVA CRIMELAB
-                    </div>
-
-                    <h1>
-                        Dosare de <span>investigație</span>
-                    </h1>
-
-                    <p>
-                        Explorează cazurile disponibile, analizează
-                        indiciile și descoperă adevărul.
-                    </p>
-                </div>
-
-                <div className="cases-toolbar">
-                    <label className="cases-search">
-                        <Search size={19} />
-                        <input
-                            type="search"
-                            placeholder="Caută după titlu, descriere sau locație..."
-                            value={cautare}
-                            onChange={(e) => setCautare(e.target.value)}
-                            aria-label="Caută dosare"
-                        />
-                    </label>
-
-                    <div className="cases-select-wrapper">
-                        <SlidersHorizontal size={17} />
-
-                        <select
-                            value={dificultate}
-                            onChange={(e) => setDificultate(e.target.value)}
-                            aria-label="Filtrează după dificultate"
+                <h1 style={{ textAlign: "center" }}>Alege dificultatea</h1>
+                <p style={{ textAlign: "center", opacity: 0.8 }}>Generează un caz nou în funcție de dificultate.</p>
+                {error && <p>{error}</p>}
+                <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: 20, marginTop: 32, maxWidth: 900, margin: "32px auto 0" }}>
+                    {[
+                        { label: "Usor", color: "#22c55e", desc: "Cazuri simple, indicii clare, puțini suspecți." },
+                        { label: "Mediu", color: "#eab308", desc: "Intrigi moderate, mai multe probe și alibiuri." },
+                        { label: "Greu", color: "#ef4444", desc: "Cazuri complexe, multe contradicții și suspecți." }
+                    ].map(({ label, color, desc }) => (
+                        <button
+                            key={label}
+                            disabled={loading}
+                            onClick={() => generate(label)}
+                            onMouseEnter={(e) => { if (!loading) e.currentTarget.style.background = color; e.currentTarget.style.color = "#fff"; }}
+                            onMouseLeave={(e) => { e.currentTarget.style.background = "transparent"; e.currentTarget.style.color = color; }}
+                            style={{
+                                padding: "32px 24px",
+                                minHeight: 160,
+                                fontSize: 22,
+                                fontWeight: 700,
+                                borderRadius: 16,
+                                border: `2px solid ${color}`,
+                                background: "transparent",
+                                color,
+                                cursor: loading ? "not-allowed" : "pointer",
+                                opacity: loading ? 0.6 : 1,
+                                transition: "all 0.2s ease",
+                                display: "flex",
+                                flexDirection: "column",
+                                alignItems: "center",
+                                justifyContent: "center",
+                                gap: 12
+                            }}
                         >
-                            <option value="Toate">Toate dificultățile</option>
-                            <option value="Ușor">Ușor</option>
-                            <option value="Mediu">Mediu</option>
-                            <option value="Dificil">Dificil</option>
-                        </select>
-                    </div>
-
-                    <select
-                        className="cases-sort"
-                        value={sortare}
-                        onChange={(e) => setSortare(e.target.value)}
-                        aria-label="Sortează dosarele"
-                    >
-                        <option value="implicit">Ordine implicită</option>
-                        <option value="titlu">Titlu A–Z</option>
-                        <option value="dificultate">Dificultate crescătoare</option>
-                    </select>
-                </div>
-
-                <div className="cases-results">
-                    <span>
-                        {loading
-                            ? "Se încarcă dosarele..."
-                            : `${cazuriFiltrate.length} dosare găsite`}
-                    </span>
-                </div>
-
-                {loading && (
-                    <div className="cases-message">
-                        <RefreshCw className="cases-spin" size={25} />
-                        <p>Se încarcă dosarele...</p>
-                    </div>
-                )}
-
-                {!loading && error && (
-                    <div className="cases-message cases-error" role="alert">
-                        <p>{error}</p>
-                        <button onClick={() => window.location.reload()}>
-                            Reîncearcă
+                            <span>{label}</span>
+                            <span style={{ fontSize: 14, fontWeight: 400, opacity: 0.9 }}>{desc}</span>
                         </button>
-                    </div>
-                )}
-
-                {!loading && !error && cazuriFiltrate.length === 0 && (
-                    <div className="cases-message">
-                        <Search size={30} />
-                        <h3>Nu am găsit niciun dosar</h3>
-                        <p>Încearcă alt termen sau schimbă filtrele.</p>
-                    </div>
-                )}
-
-                {!loading && !error && cazuriFiltrate.length > 0 && (
-                    <div className="cases-grid">
-                        {cazuriFiltrate.map((caz) => (
-                            <CaseCard key={caz.id} caz={caz} />
-                        ))}
-                    </div>
-                )}
-
+                    ))}
+                </div>
+                {loading && <p>Se generează...</p>}
             </div>
         </div>
     );
 }
-
-export default Cases;

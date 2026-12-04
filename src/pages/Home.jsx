@@ -19,17 +19,17 @@ import "../styles/home.css";
 
 const statistici = [
     {
-        numar: "06",
-        titlu: "Cazuri disponibile",
+        numar: "∞",
+        titlu: "Cazuri generabile",
         icon: FolderOpen
     },
     {
-        numar: "24",
-        titlu: "Probe de analizat",
+        numar: "∞",
+        titlu: "Probe generate",
         icon: Microscope
     },
     {
-        numar: "12",
+        numar: "∞",
         titlu: "Suspecți",
         icon: Users
     }
