@@ -4,7 +4,7 @@ import { calculateScore } from "./scoring.mjs";
 import cors from "cors";
 import dotenv from "dotenv";
 import Groq from "groq-sdk";
-import { readFileSync } from "node:fs";
+import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { SUSPECT_PROFILES } from "./suspectProfiles.mjs";
 
 import { getDisclosureProgress } from "./caseSecrets.mjs";
@@ -81,7 +81,6 @@ const groq = new Groq({
 /** @type {Record<string, SuspectProfile>} */
 const profiles = SUSPECT_PROFILES;
 
-/** @returns {Database} */
 function loadDatabase() {
     return JSON.parse(
         readFileSync(
@@ -89,6 +88,16 @@ function loadDatabase() {
             "utf-8"
         )
     );
+}
+function loadGeneratedSolutions() {
+    const path = new URL("./generatedSolutions.json", import.meta.url);
+    if (!existsSync(path)) return {};
+    try { return JSON.parse(readFileSync(path, "utf-8")); } catch { return {}; }
+}
+function saveGeneratedSolution(caseId, solutionSuspectId) {
+    const solutions = loadGeneratedSolutions();
+    solutions[String(caseId)] = String(solutionSuspectId);
+    writeFileSync(new URL("./generatedSolutions.json", import.meta.url), JSON.stringify(solutions, null, 2));
 }
 
 const EVIDENCE_REACTIONS = new Map(Object.entries({
@@ -155,6 +164,7 @@ function calculateStats(stats, reaction) {
  */
 
 function buildSuspectPrompt(suspect, caseData, profile, timeline) {
+    const memorie = suspect.memorie ? `\nMEMORIA TA\n\n${suspect.memorie}\n` : "";
     return `
 Ești ${suspect.name}, un personaj fictiv din jocul
 criminalistic CrimeLab.
@@ -167,7 +177,7 @@ Nume: ${suspect.name}
 Descriere: ${suspect.description}
 Personalitate: ${profile.personality}
 Stil de exprimare: ${profile.speech}
-
+${memorie}
 CONTEXTUL CAZULUI
 
 Caz: ${caseData.title}
@@ -296,7 +306,8 @@ app.post("/api/accusation", (req, res) => {
         if (!caseData) return res.status(404).json({ error: "Cazul nu există." });
         const suspect = db.suspects.find(item => String(item.id) === suspectId && String(item.caseId) === caseId);
         if (!suspect) return res.status(400).json({ error: "Suspectul nu aparține cazului." });
-        const solution = CASE_SOLUTIONS.get(caseId);
+        const generated = loadGeneratedSolutions();
+        const solution = generated[caseId] || CASE_SOLUTIONS.get(caseId);
         if (!solution) return res.status(422).json({ error: "Cazul nu are o soluție configurată." });
         const correct = solution === suspectId;
         const scoring = calculateScore(db, caseId, suspectId, correct, progress);
@@ -377,13 +388,11 @@ app.post("/api/interrogate", async (req, res) => {
             });
         }
 
-        const profile = profiles[String(suspect.id)];
-
-        if (!profile) {
-            return res.status(404).json({
-                error: "Personalitatea suspectului nu este configurată.",
-            });
-        }
+        const profile = profiles[String(suspect.id)] || {
+            personality: "rezervat, cooperant",
+            speech: "natural, concis",
+            sensitiveTopics: []
+        };
 
         const timeline = db.timeline.filter(
             (item) =>
@@ -582,6 +591,38 @@ ${question.trim()}
                     : "Suspectul nu poate răspunde momentan.",
         });
     }
+});
+
+app.post("/api/generate-case", async (req, res) => {
+    try {
+        const { difficulty } = req.body || {};
+        if (!["Usor","Mediu","Greu"].includes(difficulty)) return res.status(400).json({ error: "Dificultate invalidă." });
+        const completion = await groq.chat.completions.create({
+            model: process.env.GROQ_MODEL || "openai/gpt-oss-20b",
+            messages: [
+                { role: "system", content: "Generează un caz criminalistic în română. Returnează exclusiv JSON cu structura: { title, description, location, victim, difficulty, evidence:[{name,description,clue}], suspects:[{name,description,alibi,statement,memorie}], timeline:[{time,event}], solutionSuspectId:number }." },
+                { role: "user", content: `Dificultate: ${difficulty}. Generează 3-5 probe, 3 suspecți, 4-6 evenimente cronologice.` }
+            ],
+            temperature: 0.7,
+            response_format: { type: "json_object" }
+        });
+        const data = JSON.parse(completion.choices[0]?.message?.content || "{}");
+        saveGeneratedSolution("__pending__", data.solutionSuspectId);
+        res.json(data);
+    } catch (e) {
+        res.status(500).json({ error: "Generarea a eșuat." });
+    }
+});
+    console.log("-----------------------------------");
+    console.log("CrimeLab AI Server pornit! [leaderboard-v2]");
+    console.log(`http://localhost:${PORT}`);
+    console.log("Personalitățile suspecților sunt configurate.");
+    console.log("-----------------------------------");
+app.post("/api/register-solution", (req, res) => {
+    const { caseId, solutionSuspectId } = req.body || {};
+    if (caseId === undefined || solutionSuspectId === undefined) return res.status(400).json({ error: "Date invalide." });
+    saveGeneratedSolution(caseId, solutionSuspectId);
+    res.json({ ok: true });
 });
 
 app.listen(PORT, "127.0.0.1", () => {

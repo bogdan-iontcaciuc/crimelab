@@ -38,12 +38,6 @@ export function calculateScore(db, caseId, suspectId, correct, progress = {
     let attemptsUsed = 0;
     let confession = false;
 
-    const confessionIds = new Map([
-        ["1", "1c"],
-        ["6", "6c"],
-        ["7", "7c"]
-    ]);
-
     for (const suspect of suspects) {
         const id = String(suspect.id);
         const session = progress?.sessions?.[id];
@@ -60,26 +54,14 @@ export function calculateScore(db, caseId, suspectId, correct, progress = {
             interrogatedCount++;
         }
 
-        const required =
-            id === "1" ? ["2", "4"] :
-                id === "6" ? ["7"] : ["8"];
-
-        const confessionId = confessionIds.get(id);
         const disclosures = session?.disclosureIds;
-        const presented = session?.presentedEvidenceIds;
 
         if (
             correct &&
             id === suspectId &&
             used >= 3 &&
-            confessionId &&
             Array.isArray(disclosures) &&
-            disclosures.includes(confessionId) &&
-            Array.isArray(presented) &&
-            required.every(
-                value => examined.has(value) &&
-                    presented.includes(value)
-            )
+            disclosures.length > 0
         ) {
             confession = true;
         }

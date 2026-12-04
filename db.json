@@ -26,6 +26,54 @@
       "difficulty": "Ușor",
       "status": "Disponibil",
       "victim": "Tabloul „Noapte pe Tamisa”"
+    },
+    {
+      "title": "Murder în grădină",
+      "description": "Într-o seară liniștită, domnul Ion Popescu a fost găsit mort în grădina casei sale. Cei de la poliție trebuie să identifice criminalul.",
+      "location": "Casa Popescu, satul Măgura, România",
+      "victim": "Ion Popescu, 58 ani, proprietar de fermă",
+      "difficulty": "Usor",
+      "id": "G020zos"
+    },
+    {
+      "title": "Pierderea semnalului de la camera de supraveghere",
+      "description": "Maria Popescu a fost găsită mortă în apartamentul său după ce a încercat să repornească camera de supraveghere care nu mai funcționa. Se suspectează că cineva a încercat să ascundă un semn de urmă.",
+      "location": "Apartament 12, blocul 5, Str. Mărăști",
+      "victim": "Maria Popescu",
+      "difficulty": "Usor",
+      "id": "2vNOnMy"
+    },
+    {
+      "title": "Cursa pierdută",
+      "description": "O victimă a dispărut în timpul unei curse de biciclete în Parcul Central, București.",
+      "location": "Parcul Central, București",
+      "victim": "Andrei Popescu, 27, pasionat de ciclism",
+      "difficulty": "Usor",
+      "id": "52nO6lA"
+    },
+    {
+      "title": "Cazul cafenelei Miezul nopții",
+      "description": "Un client a fost găsit mort în cafenea, cu un inel de aur pe deget, iar o fotografie de pe telefon a arătat o fereastră deschisă la o noapte întunecată.",
+      "location": "Cafeneaua Miezul nopții, Str. Florilor 12, București",
+      "victim": "Ion Popescu, 45 de ani, proprietar al cafenelei",
+      "difficulty": "Usor",
+      "id": "zTB5YRC"
+    },
+    {
+      "title": "Misterul la Muntele Vântului",
+      "description": "Elena Popescu, o ghidă locală, a fost găsită mortă pe drumul de la Poiana Măgura, fără semne de luptă. Investigarea indică un act deliberat.",
+      "location": "Poiana Măgura, România",
+      "victim": "Elena Popescu, 32, ghidă de drumeții",
+      "difficulty": "Mediu",
+      "id": "VoyYuyv"
+    },
+    {
+      "title": "În lumina reflectoarelor",
+      "description": "Un om de afaceri a fost găsit mort în biroul său, cu o rană la cap, iar scena pare a fi un accident, dar anumite detalii indică un crime orchestrat.",
+      "location": "București, Palatul Băilor, biroul directorului.",
+      "victim": "Andrei Popescu, 45, director general al companiei Băilor.",
+      "difficulty": "Mediu",
+      "id": "JqMwMjo"
     }
   ],
   "evidence": [
@@ -108,6 +156,174 @@
       "description": "O chitanță mototolită găsită în coșul de gunoi din hol.",
       "type": "Document",
       "clue": "Chitanța este pe numele paznicului George Vasile și arată că și-a achitat toate datoriile chiar în dimineața zilei jafului."
+    },
+    {
+      "name": "Cigaretă golă",
+      "description": "Cigaretă găsită lângă corp, cu aluat de țigară în mâna stângă",
+      "clue": "Marcă de țigară 'Sunt'",
+      "caseId": "G020zos",
+      "id": "f5Tj-AW"
+    },
+    {
+      "name": "Fotografie de la fereastră",
+      "description": "Fotografie pe telefon cu o siluetă în noapte",
+      "clue": "Siluită portretizată în fereastră, nu este familiară",
+      "caseId": "G020zos",
+      "id": "Gj6rLdz"
+    },
+    {
+      "name": "Pălărie pierdută",
+      "description": "Pălărie de piele, cu cravată roșie",
+      "clue": "Culoare roșie, tip de cravată tipărită",
+      "caseId": "G020zos",
+      "id": "4hm8xw6"
+    },
+    {
+      "name": "Bănuială de sânge",
+      "description": "Sânge de tip B, cu un fragment de țigară",
+      "clue": "Tipul de țigară confirmat",
+      "caseId": "G020zos",
+      "id": "U5N-x_h"
+    },
+    {
+      "name": "Fotografie cu minge de tenis",
+      "description": "Fotografie a fost găsită pe birou, pare a fi scosă de la o minge de tenis.",
+      "clue": "Poate indica o prezență a unui sportiv.",
+      "caseId": "2vNOnMy",
+      "id": "lEwF7Wx"
+    },
+    {
+      "name": "Pachet de ștampilă",
+      "description": "Un pachet de ștampilă de la un magazin local, restul marfă lăsate pe podea.",
+      "clue": "Poate fi folosită pentru a marca un obiect.",
+      "caseId": "2vNOnMy",
+      "id": "672Nye0"
+    },
+    {
+      "name": "Înregistrare audio scurtă",
+      "description": "Înregistrare audio de 12 secunde, în care se aud pași și o voce care spune \"Nu lăsa camera să funcționeze\".",
+      "clue": "Probabil vocea celui care a provocat incidentul.",
+      "caseId": "2vNOnMy",
+      "id": "7Y4982o"
+    },
+    {
+      "name": "Pachet de bomboane",
+      "description": "Pachet de bomboane lăsat pe podea, resturile lăsate pe podea.",
+      "clue": "Poate fi folosită ca distractor.",
+      "caseId": "2vNOnMy",
+      "id": "xeIIdMx"
+    },
+    {
+      "name": "Bicicleta roșie",
+      "description": "Bicicleta pe care o conducea victimul, găsită la marginea drumului",
+      "clue": "țintă de șoc și pete de apă",
+      "caseId": "52nO6lA",
+      "id": "-uJtc3Q"
+    },
+    {
+      "name": "Fotografie pe telefon",
+      "description": "Fotografie cu un bărbat ciudat în fundal",
+      "clue": "bărbatul are tatuaj pe braț",
+      "caseId": "52nO6lA",
+      "id": "NmShkpb"
+    },
+    {
+      "name": "Jurnal de bord",
+      "description": "Jurnal de bord cu traseu și timp",
+      "clue": "se oprește la 10:15, unde a dispărut",
+      "caseId": "52nO6lA",
+      "id": "hYUqTSk"
+    },
+    {
+      "name": "Mărturie martor",
+      "description": "Martorul a văzut o persoană în rochiță",
+      "clue": "persoana a dispărut în curte",
+      "caseId": "52nO6lA",
+      "id": "RfSgUiL"
+    },
+    {
+      "name": "Inel de aur",
+      "description": "Inel de aur 14k cu un mic diamant, găsit pe degetul victimului",
+      "clue": "Poate indica un inel de familie, sau poate un obiect lăsat de un suspect",
+      "caseId": "zTB5YRC",
+      "id": "TP7_S5J"
+    },
+    {
+      "name": "Fotografie",
+      "description": "Fotografie de pe telefonul victimului, arătând fereastra deschisă și umbre",
+      "clue": "Arată o siluetă în apropiere",
+      "caseId": "zTB5YRC",
+      "id": "XAaNK9N"
+    },
+    {
+      "name": "Urme de pași",
+      "description": "Urme de pași de la intrare spre fereastră, lăsate de o pantă de pantofi de cauciuc",
+      "clue": "Pot indica direcția suspectului",
+      "caseId": "zTB5YRC",
+      "id": "-8eayss"
+    },
+    {
+      "name": "Cămașa deteriorată",
+      "description": "Părți rase și pete de sânge",
+      "clue": "Cămașa era proprietatea lui Elena, dar s-a găsit în zona de adăpost al lui Adrian",
+      "caseId": "VoyYuyv",
+      "id": "vkuordK"
+    },
+    {
+      "name": "Picioare în pământ",
+      "description": "Urme de pași linii drepte, cu amprente distincte",
+      "clue": "Amprentele corespund cu talpa încălțămintei lui Adrian Ionescu",
+      "caseId": "VoyYuyv",
+      "id": "5F43_IF"
+    },
+    {
+      "name": "Ceas de buzunar spart",
+      "description": "Ceasul a fost spart în jumătate",
+      "clue": "Ceasul aparține lui Adrian și a fost găsit lângă trup",
+      "caseId": "VoyYuyv",
+      "id": "sqL5bEN"
+    },
+    {
+      "name": "Înregistrări telefonice",
+      "description": "Mesaje și apeluri înregistrate la 13:45",
+      "clue": "Ultimul apel a fost către Maria Vasile, dar Maria a confirmat că era în adăpost la acel timp",
+      "caseId": "VoyYuyv",
+      "id": "p2vm43H"
+    },
+    {
+      "name": "Mănușă îngălbenită",
+      "description": "Mănușă de piele cu pete de sânge",
+      "clue": "Mănușa a fost identificată ca fiind a lui Adrian prin codul de serial",
+      "caseId": "VoyYuyv",
+      "id": "cNn6EmR"
+    },
+    {
+      "name": "Pălărie găsită lângă birou",
+      "description": "O pălărie de tip fedora, cu un mic semn de culoare albastru.",
+      "clue": "Semnul corespunde cu logo-ul unei firme de consultanță.",
+      "caseId": "JqMwMjo",
+      "id": "gLP8dKa"
+    },
+    {
+      "name": "Fotografie de la cameră de supraveghere",
+      "description": "O imagine a unei siluete neidentificate care intră în birou la 18:30.",
+      "clue": "Persoana purta o cămașă neagră și o pălărie.",
+      "caseId": "JqMwMjo",
+      "id": "e3rNUK3"
+    },
+    {
+      "name": "Jurnal de bord al vehiculului de la 18:00-19:00",
+      "description": "Înregistrarea GPS arată că vehiculul a fost în zona biroului la 18:45, apoi s-a îndepărtat spre sud.",
+      "clue": "Vehiculul aparține companiei X.",
+      "caseId": "JqMwMjo",
+      "id": "V2bDU66"
+    },
+    {
+      "name": "Pachet de documente confidențiale",
+      "description": "Un pachet de documente cu semnătura lui Andrei, marcat 'Confidențial', găsit pe scaunul său.",
+      "clue": "Documentele conțin informații despre o potențială fraudă internă.",
+      "caseId": "JqMwMjo",
+      "id": "r3hcwmv"
     }
   ],
   "suspects": [
@@ -182,6 +398,123 @@
       "description": "Agentul de pază de serviciu în noaptea jafului.",
       "alibi": "Susține că patrula la etajul superior.",
       "statement": "Spune că era la etaj în momentul jafului și că este strâmtorat de bani, motiv pentru care a evitat să discute despre situația lui financiară."
+    },
+    {
+      "name": "Maria Popescu",
+      "description": "Soție, 55 ani, proprietar de cafenea",
+      "alibi": "Era în cafenea, clientele au confirmat",
+      "statement": "Nu am știut ce a întâmplat",
+      "memorie": "A văzut soțul în noapte, dar nu l-a văzut moarte",
+      "caseId": "G020zos",
+      "id": "kF76R0b"
+    },
+    {
+      "name": "Ana Popa",
+      "description": "Vecina, proprietar de cafenea",
+      "alibi": "Afirma că a fost în cafenea de la 21:00 la 22:00",
+      "statement": "Nu am văzut nimic suspect",
+      "memorie": "Își amintește că a auzit un zgomot ciudat în noaptea respectivă.",
+      "caseId": "2vNOnMy",
+      "id": "YIjs9yt"
+    },
+    {
+      "name": "Ionel Ionescu",
+      "description": "Prieten de la facultate, cunoscut pentru hobby-ul de fotbal",
+      "alibi": "Afirma că a fost în parc la 21:30",
+      "statement": "Nu am avut nimic de făcut cu camera de supraveghere",
+      "memorie": "Își amintește că Maria a vorbit despre problemele sale cu camera.",
+      "caseId": "2vNOnMy",
+      "id": "0iC5_uf"
+    },
+    {
+      "name": "Gheorghe Vasilescu",
+      "description": "Chirigator al apartamentului",
+      "alibi": "Afirma că era în birou la 22:00",
+      "statement": "Nu am avut acces la camera de supraveghere",
+      "memorie": "Își amintește că a văzut o minge de tenis pe birou.",
+      "caseId": "2vNOnMy",
+      "id": "TNa77U7"
+    },
+    {
+      "name": "Maria Ionescu",
+      "description": "Vecină, cunoscută pentru dispută cu victimul",
+      "alibi": "La birou de la 9:30-12:00",
+      "statement": "Nu am văzut pe nimeni",
+      "memorie": "Sunt mereu punctuală, nu am știut nimic",
+      "caseId": "52nO6lA",
+      "id": "d6uye_7"
+    },
+    {
+      "name": "Alexandru Dobre",
+      "description": "Colega de la muncă, a avut conflict cu victimul",
+      "alibi": "În sala de conferințe",
+      "statement": "Nu am avut nimic de spus",
+      "memorie": "Am fost în conferință, nu am știut nimic",
+      "caseId": "52nO6lA",
+      "id": "0qQI8St"
+    },
+    {
+      "name": "George Marinescu",
+      "description": "Colega de biciclete, a fost în prezența victimului",
+      "alibi": "În pariu cu prietenii",
+      "statement": "Am fost în pariu, nu am avut legătură",
+      "memorie": "Mă bucur că am petrecut timpul, nu am știut nimic",
+      "caseId": "52nO6lA",
+      "id": "XKHVlz1"
+    },
+    {
+      "name": "Maria Vasile",
+      "description": "Turistă, 27, din București, a participat la drumeție",
+      "alibi": "A declarat că a stat în adăpost cu Elena la 13:45",
+      "statement": "Nu am văzut nimic suspect",
+      "memorie": "Am avut o discuție cu Elena despre drumul de pe 14:00",
+      "caseId": "VoyYuyv",
+      "id": "YTIZUp7"
+    },
+    {
+      "name": "Adrian Ionescu",
+      "description": "Ghid de drumeții, 38, cunoscut pentru metodele sale stricte",
+      "alibi": "A susținut că a fost în adăpostul de la 13:00 la 14:30",
+      "statement": "Nu am avut niciun motiv să-i fac rău lui Elena",
+      "memorie": "Îmi amintesc că am văzut-o pe Elena în grup până la 13:45",
+      "caseId": "VoyYuyv",
+      "id": "bmv65eQ"
+    },
+    {
+      "name": "Andrei Petrescu",
+      "description": "Vânător local, 45, nu a participat la drumeție",
+      "alibi": "A spus că era la casa de lemn în timpul evenimentului",
+      "statement": "Nu am avut contact cu Elena",
+      "memorie": "Nu am văzut nimic neobișnuit",
+      "caseId": "VoyYuyv",
+      "id": "tOWLBS_"
+    },
+    {
+      "name": "Mihai Ionescu",
+      "description": "Angajat de la departamentul financiar, 38, cunoscut pentru conflictele cu Andrei.",
+      "alibi": "S-a aflat la biroul de contabilitate la 18:30, a trimis un e-mail de la acolo.",
+      "statement": "Nu am avut niciodată o ceartă cu Andrei, am fost în biroul de contabilitate.",
+      "memorie": "Înseamnă că a fost prezent la birou, dar nu în zona directorului.",
+      "caseId": "JqMwMjo",
+      "id": "GTI3Lxp"
+    },
+    {
+      "name": "Elena Popescu",
+      "description": "Soția lui Andrei, 42, a fost implicată în negocierea unui parteneriat cu firma X.",
+      "alibi": "A participat la o întâlnire cu firma X la 18:45, în afara orașului.",
+      "statement": "Nu am fost la birou, am fost la întâlnire.",
+      "memorie": "A avut acces la toate documentele lui Andrei.",
+      "caseId": "JqMwMjo",
+      "id": "QJV1hbh"
+    },
+    {
+      "name": "Dragoș Marin",
+      "description": "Consultant extern, 50, a fost angajat pentru a verifica fraudele interne.",
+      "alibi": "A fost la o conferință de la hotelul Grand, începând de la 17:00, și a revenit la birou la 19:00.",
+      "statement": "Nu am văzut nimeni la birou, am fost ocupat la conferință.",
+      "memorie": "Conferința a avut loc în zona hotelului, iar la birou nu a fost nimeni.",
+      "caseId": "JqMwMjo",
+      "id": "dfMsU0S"
     }
   ],
   "timeline": [
@@ -238,6 +571,108 @@
       "caseId": "3",
       "time": "22:45",
       "event": "Lipsa tabloului este observată de personal."
+    },
+    {
+      "time": "20:00",
+      "event": "Maria petrece cu prietenii",
+      "caseId": "2vNOnMy",
+      "id": "4U3FK0r"
+    },
+    {
+      "time": "21:00",
+      "event": "Maria pleacă spre casă",
+      "caseId": "2vNOnMy",
+      "id": "sem0_W4"
+    },
+    {
+      "time": "21:15",
+      "event": "Maria intră în apartament",
+      "caseId": "2vNOnMy",
+      "id": "VQlqg_c"
+    },
+    {
+      "time": "21:30",
+      "event": "Maria încearcă să repornească camera de supraveghere",
+      "caseId": "2vNOnMy",
+      "id": "z1Cg1Yv"
+    },
+    {
+      "time": "22:00",
+      "event": "Maria este găsită mortă",
+      "caseId": "2vNOnMy",
+      "id": "2S1tqRz"
+    },
+    {
+      "time": "22:05",
+      "event": "Telefonul Maria sună la 22:05",
+      "caseId": "2vNOnMy",
+      "id": "B6KllmR"
+    },
+    {
+      "time": "08:00",
+      "event": "Grupul începe drumeția",
+      "caseId": "VoyYuyv",
+      "id": "rEBpCyG"
+    },
+    {
+      "time": "12:00",
+      "event": "Pauză de prânz",
+      "caseId": "VoyYuyv",
+      "id": "3VtnfLe"
+    },
+    {
+      "time": "13:45",
+      "event": "Elena dispărută, ultima apariție în adăpost",
+      "caseId": "VoyYuyv",
+      "id": "QL3YmJJ"
+    },
+    {
+      "time": "10:30",
+      "event": "Ajung la vârf, fotografii",
+      "caseId": "VoyYuyv",
+      "id": "ic1p5Gs"
+    },
+    {
+      "time": "16:00",
+      "event": "Corp găsit în zona de adăpost",
+      "caseId": "VoyYuyv",
+      "id": "PInOZs4"
+    },
+    {
+      "time": "14:30",
+      "event": "Încep căutarea",
+      "caseId": "VoyYuyv",
+      "id": "vXn7ciT"
+    },
+    {
+      "time": "18:00",
+      "event": "Andrei a închis biroul și a plecat pentru o întâlnire.",
+      "caseId": "JqMwMjo",
+      "id": "OjhCTkk"
+    },
+    {
+      "time": "19:00",
+      "event": "Andrei a fost găsit mort în biroul său.",
+      "caseId": "JqMwMjo",
+      "id": "NPohaJI"
+    },
+    {
+      "time": "18:45",
+      "event": "Elena a intrat în birou pentru a verifica documentele.",
+      "caseId": "JqMwMjo",
+      "id": "8q5Yq1c"
+    },
+    {
+      "time": "18:30",
+      "event": "Mihai a intrat în biroul de contabilitate și a trimis un e-mail.",
+      "caseId": "JqMwMjo",
+      "id": "MJ5Po-M"
+    },
+    {
+      "time": "18:50",
+      "event": "O siluetă neidentificată intră în biroul directorului, apoi se îndepărtează.",
+      "caseId": "JqMwMjo",
+      "id": "vumLKNw"
     }
   ],
   "scores": []
