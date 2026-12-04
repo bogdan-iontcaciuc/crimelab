@@ -122,6 +122,62 @@
       "victim": "Maria Ionescu",
       "difficulty": "Usor",
       "id": "vo1vPme"
+    },
+    {
+      "title": "Misterul Căldării",
+      "description": "Un om de afaceri, Victor Ionescu, a fost găsit mort în biroul său, cu o semnătură de înșelătorie.",
+      "location": "Biroul 12, Clădirea Centrală, București",
+      "victim": "Victor Ionescu, 45 de ani, proprietar al companiei Ionescu & Co.",
+      "difficulty": "Usor",
+      "id": "GUxH651"
+    },
+    {
+      "title": "Cazul Bătrânului Munte",
+      "description": "În satul Muntele, un istoric local, Andrei Popescu, a fost găsit mort în biblioteca satului. Fără semne de violență, dar cu o carte deschisă la pagină 42. Ancheta trebuie să dezvăluie cine a provocat moartea.",
+      "location": "Satul Muntele, România",
+      "victim": "Andrei Popescu",
+      "difficulty": "Usor",
+      "id": "Q3fUYPU"
+    },
+    {
+      "title": "Cazul Telefonului Răsturnat",
+      "description": "În centrul vechi al Bucureștiului, proprietarul unei cafenele a fost găsit fără viață în interiorul localului, în timp ce telefonul său era rulat pe un telefon mobil. Investigarea dezvăluie o serie de indicii contradictorii și un cerc de suspecți cu motive aparent neobișnuite.",
+      "location": "Centrul Vechi, București",
+      "victim": "Andrei Popescu, 34, proprietar de cafenea",
+      "difficulty": "Usor",
+      "id": "i7wyi9g"
+    },
+    {
+      "title": "Moartea în Biblioteca Veche",
+      "description": "Într-o zi liniștită, bibliotecara Elena Popescu a fost găsită decedată în sala de lectură.",
+      "location": "Biblioteca Veche, București",
+      "victim": "Elena Popescu",
+      "difficulty": "Usor",
+      "id": "uv7gvQ1"
+    },
+    {
+      "title": "Misterul portofelului dispărut",
+      "description": "Maria Popescu, o studentă de 28 de ani, a rămas fără portofelul ei într-o cafenea populară din București. În ciuda faptului că a comandat o cafea și a petrecut o oră în locuință, portofelul a dispărut fără urmă. Investigarea implică trei persoane suspecte și o serie de probe care trebuie analizate.",
+      "location": "Cafenea \"Cafea și Cărți\", str. Lipscani, București",
+      "victim": "Maria Popescu, 28, studentă la Universitatea din București",
+      "difficulty": "Usor",
+      "id": "38ftFct"
+    },
+    {
+      "title": "Misteriul bărbătească din parcul central",
+      "description": "O femeie a fost găsită fără viață în parc. Ce s-a întâmplat?",
+      "location": "Parcul Central, București",
+      "victim": "Elena Popescu, 34, avocată",
+      "difficulty": "Usor",
+      "id": "2QMAnbL"
+    },
+    {
+      "title": "Cazul Cărții Răzvrătiți",
+      "description": "Într-o noapte rece, în biserica veche din București, un manuscris rar a fost furat și victima a fost găsită fără viață. În cercetarea cazului, se descoperă indicii contradictorii.",
+      "location": "Biserica Sfântul Ioan, București",
+      "victim": "Marius Popescu, 42, scriitor și colecționar de manuscrise rare",
+      "difficulty": "Mediu",
+      "id": "g0RNaJe"
     }
   ],
   "evidence": [
@@ -526,6 +582,216 @@
       "clue": "Potrivire cu cheile casei",
       "caseId": "vo1vPme",
       "id": "zg2WVU8"
+    },
+    {
+      "name": "Fotografie de la birou",
+      "description": "Fotografie cu biroul și un obiect strălucitor",
+      "clue": "Un obiect de metal în mâinile victimei",
+      "caseId": "GUxH651",
+      "id": "iCzAlxy"
+    },
+    {
+      "name": "Caiet de conturi",
+      "description": "Caietul de conturi al companiei cu ultimele tranzacții",
+      "clue": "O tranzacție neobișnuită de 50.000 RON la data de 15/08/2023",
+      "caseId": "GUxH651",
+      "id": "WKGUi_t"
+    },
+    {
+      "name": "Telefon mobil",
+      "description": "Telefonul mobil al victimei",
+      "clue": "Mesaj de la un număr necunoscut cu conținut amenințător",
+      "caseId": "GUxH651",
+      "id": "7X7i03P"
+    },
+    {
+      "name": "Amprentă de cip",
+      "description": "Amprentă de cip de la telefon",
+      "clue": "Amprenta nu corespunde cu cea a victimei",
+      "caseId": "GUxH651",
+      "id": "XNbOOvS"
+    },
+    {
+      "name": "Jurnal de călătorie",
+      "description": "Jurnalul de călătorie al victimei",
+      "clue": "Note despre întâlnirea de seară cu un client",
+      "caseId": "GUxH651",
+      "id": "8bqGoY_"
+    },
+    {
+      "name": "Carte deschisă",
+      "description": "Cartea de istorie locală deschisă la pagina 42, cu semne de zgârieturi.",
+      "clue": "Posibilă înșelăciune cu conținutul paginii.",
+      "caseId": "Q3fUYPU",
+      "id": "X2SGMwq"
+    },
+    {
+      "name": "Pălăria pierdută",
+      "description": "O pălărie de piele roșie găsită în fața bibliotecii.",
+      "clue": "Poate indica prezența unui vizitator.",
+      "caseId": "Q3fUYPU",
+      "id": "1l2em46"
+    },
+    {
+      "name": "Fotografie",
+      "description": "O fotografie cu Andrei și trei persoane, dar una este neclară.",
+      "clue": "Identificarea persoanei neclare.",
+      "caseId": "Q3fUYPU",
+      "id": "XPoWLIf"
+    },
+    {
+      "name": "Telefon mobil",
+      "description": "Telefonul și-a rămas bateria complet încărcată și a înregistrat o voce misterioasă la 22:15",
+      "clue": "Înregistrarea audio conține un număr de telefon care nu apare în registrele telefonice",
+      "caseId": "i7wyi9g",
+      "id": "WIvZpv4"
+    },
+    {
+      "name": "Fotografie de la cameră",
+      "description": "O fotografie de la camera de supraveghere a localului arată un bărbat în haine negre, cu o mască de catifea, apropie de intrare",
+      "clue": "Fotografia nu oferă detalii clare, dar evidențiază o siluetă subțire",
+      "caseId": "i7wyi9g",
+      "id": "vk0TElk"
+    },
+    {
+      "name": "Pălărie pierdută",
+      "description": "O pălărie de tip fedora, cu logo-ul cafenelei, a fost găsită pe scaunul din spate",
+      "clue": "Pălăria are semnături distincte pe partea interioară",
+      "caseId": "i7wyi9g",
+      "id": "d6D20XM"
+    },
+    {
+      "name": "Marcator de carte sângeros",
+      "description": "Un marcator de carte marcat cu sânge, găsit lângă corp",
+      "clue": "sânge de tip B",
+      "caseId": "uv7gvQ1",
+      "id": "JoeAggW"
+    },
+    {
+      "name": "Fereastră spartă",
+      "description": "O fereastră spartă cu sticlă ruptă în partea inferioară",
+      "clue": "înălțime de 2,5 m de la sol",
+      "caseId": "uv7gvQ1",
+      "id": "bt5iOBt"
+    },
+    {
+      "name": "Urme de pași",
+      "description": "Urme de pași în zăpadă, cu talpă de pantofi de cauciuc",
+      "clue": "marci de talpă de 38",
+      "caseId": "uv7gvQ1",
+      "id": "U7eeoOK"
+    },
+    {
+      "name": "Scrisoare ruptă",
+      "description": "O scrisoare spartă în jumătate, cu cuvinte de amenințare",
+      "clue": "scris: \"Nu te întoarce\"",
+      "caseId": "uv7gvQ1",
+      "id": "-uq8CK-"
+    },
+    {
+      "name": "Fotografie de la cameră de supraveghere",
+      "description": "Imagini înregistrate la 9:30, care arată o siluetă apropiată de barda cafenelei",
+      "clue": "Silueta poate fi comparată cu portretul suspectului",
+      "caseId": "38ftFct",
+      "id": "_Z4HKrt"
+    },
+    {
+      "name": "Cârlig de portofel",
+      "description": "Un cârlig metalic mic, cu marca de pe portofel, găsit pe podeaua cafenelei",
+      "clue": "Poate fi asociat cu un client care a lăsat portofelul pe podea",
+      "caseId": "38ftFct",
+      "id": "0gxO3fg"
+    },
+    {
+      "name": "Pachet de gumă de mestecat",
+      "description": "Un pachet de gumă, găsit în portofel, cu un mic rest de lichid de pe ochelari",
+      "clue": "Poate indica cine a folosit portofelul înainte de dispariție",
+      "caseId": "38ftFct",
+      "id": "MC_8_-r"
+    },
+    {
+      "name": "Mesaj pe telefon",
+      "description": "Un mesaj text de la Elena Radu, care spune: \"Îmi pare rău, Maria, nu am văzut nimic\"",
+      "clue": "Arată că Elena a avut o conversație cu Maria în timpul incidentului",
+      "caseId": "38ftFct",
+      "id": "99jFU1Y"
+    },
+    {
+      "name": "Bilet de cafea",
+      "description": "Un bilet de cafea cu data și ora, semnat de Maria",
+      "clue": "Confirmă prezența Mariei în cafenea la ora corectă",
+      "caseId": "38ftFct",
+      "id": "Gwsev2h"
+    },
+    {
+      "name": "Bucăți de țigară",
+      "description": "Țigări rămase la locul crimei",
+      "clue": "Numărul de țigări și tipul (Marlboro)",
+      "caseId": "2QMAnbL",
+      "id": "FBBevbc"
+    },
+    {
+      "name": "Fotografie cu fața suspectului",
+      "description": "Fotografie de la cameră de supraveghere",
+      "clue": "Identifică un bărbat cu tatuaj pe umăr",
+      "caseId": "2QMAnbL",
+      "id": "aaaCCzG"
+    },
+    {
+      "name": "Fotocopie de document",
+      "description": "Fotocopie de contract de vânzare",
+      "clue": "Data semnării",
+      "caseId": "2QMAnbL",
+      "id": "wERTs0l"
+    },
+    {
+      "name": "Semnătură pe ochelari",
+      "description": "Semnătură la ochelari de protecție",
+      "clue": "Semnătură diferită",
+      "caseId": "2QMAnbL",
+      "id": "Ll2P4Hk"
+    },
+    {
+      "name": "Pălărie pierdută",
+      "description": "Pălărie de puf la marginea poteci",
+      "clue": "Mărimea 58",
+      "caseId": "2QMAnbL",
+      "id": "jlUGNTu"
+    },
+    {
+      "name": "Păr de păr",
+      "description": "Un fir de păr fin, de culoare închisă, găsit pe podea lângă altar.",
+      "clue": "Posibilă legătură cu un bărbat cu păr închis.",
+      "caseId": "g0RNaJe",
+      "id": "CV4fAlF"
+    },
+    {
+      "name": "Scrisoare de la un prieten",
+      "description": "O scrisoare anonimă, cerând să nu se publice fapta.",
+      "clue": "Poate indica un motiv personal.",
+      "caseId": "g0RNaJe",
+      "id": "pKFhYiM"
+    },
+    {
+      "name": "Mănușă de cauciuc",
+      "description": "O mănușă de cauciuc roșie, găsită în sacul de gunoi al bisericii.",
+      "clue": "Poate fi legată de un bărbat care poartă mănuși.",
+      "caseId": "g0RNaJe",
+      "id": "U6RyRW9"
+    },
+    {
+      "name": "Bilet de tren",
+      "description": "Bilet de tren pentru Linia 7, data 12/03/2024, cu numele 'Ion Ionescu'.",
+      "clue": "Suspectul ar fi plecat de la stație.",
+      "caseId": "g0RNaJe",
+      "id": "KTw_eCw"
+    },
+    {
+      "name": "Fotografie de la eveniment",
+      "description": "O fotografie de la aniversarea bisericii, în care se vede un bărbat cu o pălărie de cărbune și o mască de carnaval.",
+      "clue": "Identificarea suspectului prin masca.",
+      "caseId": "g0RNaJe",
+      "id": "3WMeK48"
     }
   ],
   "suspects": [
@@ -807,6 +1073,114 @@
       "memorie": "A văzut-o la petrecere",
       "caseId": "vo1vPme",
       "id": "YqYyq8q"
+    },
+    {
+      "name": "Ionel Gheorghe",
+      "description": "Tânărul local, 28 ani, a fost văzut în biblioteca în seara aceea.",
+      "alibi": "Își plimbă câinele pe drum spre munte.",
+      "statement": "Nu am fost în biblioteca. Am plimbat câinele.",
+      "memorie": "Am mers pe drum spre munte, câinele a latit.",
+      "caseId": "Q3fUYPU",
+      "id": "DYcUw1u"
+    },
+    {
+      "name": "Maria Ionescu",
+      "description": "Angajată la cafenea, cu experiență de 5 ani",
+      "alibi": "La 22:30, Maria a fost în bucătărie pregătind deserturi pentru clientela de seară",
+      "statement": "„Nu am avut niciun motiv să fac ceva rău. Am fost întotdeauna loială",
+      "memorie": "Nu se aminteste de numarul telefonic menționat în înregistrare",
+      "caseId": "i7wyi9g",
+      "id": "QrAImlD"
+    },
+    {
+      "name": "Vasile Dumitrescu",
+      "description": "Vechi angajat, concediat de o lună în urmă",
+      "alibi": "Închiriat apartament, fără telefon",
+      "statement": "Nu am avut timp să vin",
+      "memorie": "Am auzit zgomote de la bibliotecă",
+      "caseId": "uv7gvQ1",
+      "id": "FTR4Xex"
+    },
+    {
+      "name": "Andrei Ionescu",
+      "description": "Asistentul bibliotecii, pasionat de cărți",
+      "alibi": "În sala de birouri, înregistrat la camera de supraveghere",
+      "statement": "Nu am avut niciun motiv să-i fac rău",
+      "memorie": "Am observat o umbră în sala de lectură",
+      "caseId": "uv7gvQ1",
+      "id": "qqSuU4e"
+    },
+    {
+      "name": "Maria Georgescu",
+      "description": "Vizitator regulat, cunoscut pentru discuțiile aprinse cu Elena",
+      "alibi": "În cafenea din apropiere, așteptând o cafea",
+      "statement": "Nu am știut de nicio conflict",
+      "memorie": "Am văzut o persoană cu o geantă neagră",
+      "caseId": "uv7gvQ1",
+      "id": "L9blwa4"
+    },
+    {
+      "name": "Ionel Ionescu",
+      "description": "Barista de 32 de ani, care lucrează la cafenea",
+      "alibi": "Înregistrat la cameră de la 10:00-11:00",
+      "statement": "\"Nu am luat nimic, am fost în spate cu cafeaua\"",
+      "memorie": "\"Am fost la cafenea tot timpul, nu am văzut nimic neobișnuit\"",
+      "caseId": "38ftFct",
+      "id": "8-NHEpg"
+    },
+    {
+      "name": "Elena Radu",
+      "description": "Clientă frecventă, 27 de ani",
+      "alibi": "S-a dus la cumpărături la Mall în aceeași oră",
+      "statement": "\"Nu am văzut nimic, cred că Maria a uitat portofelul\"",
+      "memorie": "\"Am uitat portofelul, dar nu cred că l-am luat pe altcineva\"",
+      "caseId": "38ftFct",
+      "id": "ByW67eh"
+    },
+    {
+      "name": "Andrei Munteanu",
+      "description": "Manager de 35 de ani, proprietar al cafenelei",
+      "alibi": "Închiriat un birou în afara orașului în acea zi",
+      "statement": "\"Nu am avut acces la cafenea în timpul acelei ore\"",
+      "memorie": "\"Am fost la birou, nu am intrat în cafenea\"",
+      "caseId": "38ftFct",
+      "id": "zIaCX3S"
+    },
+    {
+      "name": "Andrei Ionescu",
+      "description": "Coleg de la birou",
+      "alibi": "La birou, la o întâlnire",
+      "statement": "Nu am avut nimic de spus",
+      "memorie": "Se amână, am fost la birou",
+      "caseId": "2QMAnbL",
+      "id": "rIi2OES"
+    },
+    {
+      "name": "Mihai Rădulescu",
+      "description": "Vecin",
+      "alibi": "La casă, în grădină",
+      "statement": "Nu am văzut nimic",
+      "memorie": "Nu am avut timp",
+      "caseId": "2QMAnbL",
+      "id": "nyWDzq2"
+    },
+    {
+      "name": "Vasile Dumitrescu",
+      "description": "Păstrător de parcuri",
+      "alibi": "Întreținerea parcului, la reparații",
+      "statement": "Nu am fost în zonă",
+      "memorie": "Am luat o pauză la 19:00",
+      "caseId": "2QMAnbL",
+      "id": "Efpzq0f"
+    },
+    {
+      "name": "Ion Ionescu",
+      "description": "Închinat de la trenul 7, 25 ani, are un istoric de furturi de artă.",
+      "alibi": "A fost la un concert de jazz în centrul orașului în timpul faptei.",
+      "statement": "Nu am niciun motiv să fure manuscrisul.",
+      "memorie": "Am văzut-o pe Marius la biserică, dar nu am interacționat cu el.",
+      "caseId": "g0RNaJe",
+      "id": "8OovLEE"
     }
   ],
   "timeline": [
@@ -1055,6 +1429,108 @@
       "event": "Colectarea probelor",
       "caseId": "vo1vPme",
       "id": "O2Ngde7"
+    },
+    {
+      "time": "08:00",
+      "event": "Elena a deschis biblioteca",
+      "caseId": "uv7gvQ1",
+      "id": "wu1-7fw"
+    },
+    {
+      "time": "10:15",
+      "event": "Un zgomot de la fereastră spartă",
+      "caseId": "uv7gvQ1",
+      "id": "-5vluW7"
+    },
+    {
+      "time": "09:30",
+      "event": "Elena citea în sala de lectură",
+      "caseId": "uv7gvQ1",
+      "id": "-WR8btl"
+    },
+    {
+      "time": "10:30",
+      "event": "Elena a fost găsită decedată",
+      "caseId": "uv7gvQ1",
+      "id": "iOZzsEq"
+    },
+    {
+      "time": "11:00",
+      "event": "Personalul a descoperit moartea",
+      "caseId": "uv7gvQ1",
+      "id": "lFK_Wnd"
+    },
+    {
+      "time": "09:00",
+      "event": "Maria intră în cafenea",
+      "caseId": "38ftFct",
+      "id": "bW80fES"
+    },
+    {
+      "time": "09:15",
+      "event": "Maria comandă o cafea",
+      "caseId": "38ftFct",
+      "id": "H8FyXHz"
+    },
+    {
+      "time": "09:30",
+      "event": "Maria își uită portofelul pe podea",
+      "caseId": "38ftFct",
+      "id": "kcMMBaI"
+    },
+    {
+      "time": "10:00",
+      "event": "Maria pleacă din cafenea",
+      "caseId": "38ftFct",
+      "id": "jVtEd_S"
+    },
+    {
+      "time": "10:05",
+      "event": "Un client găsește portofelul pe podea",
+      "caseId": "38ftFct",
+      "id": "QRE8vC0"
+    },
+    {
+      "time": "09:45",
+      "event": "Maria își dă seama că portofelul lipsește",
+      "caseId": "38ftFct",
+      "id": "F0A-qgq"
+    },
+    {
+      "time": "18:30",
+      "event": "Victimă intră în parc pentru a se plimba",
+      "caseId": "2QMAnbL",
+      "id": "RWc_Am4"
+    },
+    {
+      "time": "19:00",
+      "event": "Victimă întâlnește un bărbat pe potecă",
+      "caseId": "2QMAnbL",
+      "id": "k1Ekve1"
+    },
+    {
+      "time": "19:15",
+      "event": "Victimă dispare",
+      "caseId": "2QMAnbL",
+      "id": "3eyhse1"
+    },
+    {
+      "time": "20:00",
+      "event": "Cameră de supraveghere surprinde intrarea bărbatului",
+      "caseId": "2QMAnbL",
+      "id": "0ANPKaz"
+    },
+    {
+      "time": "19:30",
+      "event": "Alte persoane raportează zgomot",
+      "caseId": "2QMAnbL",
+      "id": "x6kWcwM"
+    },
+    {
+      "time": "20:30",
+      "event": "Evidența de la parc este analizată",
+      "caseId": "2QMAnbL",
+      "id": "ETM4M8g"
     }
   ],
   "scores": []

@@ -1,4 +1,5 @@
 import { Routes, Route, useLocation } from "react-router-dom";
+import { useEffect, useRef, useState } from "react";
 import Navbar from "./components/Navbar";
 import Home from "./pages/Home";
 import Investigation from "./pages/Investigation";
@@ -8,6 +9,8 @@ import Leaderboard from "./pages/Leaderboard";
 import About from "./pages/About";
 import Interrogation from "./pages/Interrogation";
 import FinalAccusation from "./pages/FinalAccusation";
+import ParticleEffects from "./components/ParticleEffects";
+import { startAmbient } from "./utils/sound";
 
 function Pagina({ titlu }) {
     return (
@@ -21,8 +24,30 @@ function Pagina({ titlu }) {
 function App() {
     const location = useLocation();
     const isInterrogation = location.pathname.startsWith("/interrogation/");
+    const [particleTrigger, setParticleTrigger] = useState(0);
+    const firstRender = useRef(true);
+
+    useEffect(() => {
+        if (firstRender.current) {
+            firstRender.current = false;
+            return;
+        }
+        setParticleTrigger((value) => value + 1);
+    }, [location.pathname]);
+
+    useEffect(() => {
+        const start = () => startAmbient();
+        window.addEventListener("pointerdown", start, { once: true });
+        window.addEventListener("keydown", start, { once: true });
+        return () => {
+            window.removeEventListener("pointerdown", start);
+            window.removeEventListener("keydown", start);
+        };
+    }, []);
+
     return (
         <>
+            <ParticleEffects trigger={particleTrigger} />
             {!isInterrogation && <Navbar />}
             <main className={isInterrogation ? "interrogation-main" : undefined}>
                 <Routes>
