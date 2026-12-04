@@ -597,17 +597,23 @@ app.post("/api/generate-case", async (req, res) => {
     try {
         const { difficulty } = req.body || {};
         if (!["Usor","Mediu","Greu"].includes(difficulty)) return res.status(400).json({ error: "Dificultate invalidă." });
-        const completion = await groq.chat.completions.create({
-            model: process.env.GROQ_MODEL || "openai/gpt-oss-20b",
-            messages: [
-                { role: "system", content: "Generează un caz criminalistic în română. Returnează exclusiv JSON cu structura: { title, description, location, victim, difficulty, evidence:[{name,description,clue}], suspects:[{name,description,alibi,statement,memorie}], timeline:[{time,event}], solutionSuspectId:number }." },
-                { role: "user", content: `Dificultate: ${difficulty}. Generează 3-5 probe, 3 suspecți, 4-6 evenimente cronologice.` }
-            ],
-            temperature: 0.7,
-            response_format: { type: "json_object" }
-        });
-        const data = JSON.parse(completion.choices[0]?.message?.content || "{}");
-        saveGeneratedSolution("__pending__", data.solutionSuspectId);
+        let data = null;
+        for (let i = 0; i < 2; i++) {
+            const completion = await groq.chat.completions.create({
+                model: process.env.GROQ_MODEL || "openai/gpt-oss-20b",
+                messages: [
+                    { role: "system", content: "Generează un caz criminalistic în română. Returnează exclusiv JSON cu structura: { title, description, location, victim, difficulty, evidence:[{name,description,clue}], suspects:[{name,description,alibi,statement,memorie}], timeline:[{time,event}], solutionSuspectId:number }." },
+                    { role: "user", content: `Dificultate: ${difficulty}. Generează 3-5 probe, 3 suspecți, 4-6 evenimente cronologice.` }
+                ],
+                temperature: 0.7,
+                response_format: { type: "json_object" }
+            });
+            try {
+                data = JSON.parse(completion.choices[0]?.message?.content || "{}");
+                if (data.title && Array.isArray(data.evidence) && Array.isArray(data.suspects) && Array.isArray(data.timeline)) break;
+            } catch {}
+        }
+        if (!data) return res.status(500).json({ error: "Generarea a eșuat." });
         res.json(data);
     } catch (e) {
         res.status(500).json({ error: "Generarea a eșuat." });

@@ -74,6 +74,54 @@
       "victim": "Andrei Popescu, 45, director general al companiei Băilor.",
       "difficulty": "Mediu",
       "id": "JqMwMjo"
+    },
+    {
+      "title": "Cazul Luminii Disparite",
+      "description": "O lumină de birou a dispărut dintr-o sală de conferințe, lăsând în urmă un mic indiciu.",
+      "location": "Hotelul Grand, Sala de conferințe A",
+      "victim": "Alexandru Ionescu, manager de proiect",
+      "difficulty": "Usor",
+      "id": "NaFOEjl"
+    },
+    {
+      "title": "Cazul Cartei pierdute",
+      "description": "Mihai Ionescu a dispărut cartea de familie în biblioteca centrală, iar la biroul de bibliotecă se găsesc indicii care sugerează că cartea a fost furată.",
+      "location": "Biblioteca Centrală, București",
+      "victim": "Mihai Ionescu",
+      "difficulty": "Usor",
+      "id": "AsMixYe"
+    },
+    {
+      "title": "Moartea la Măcinăria Veche",
+      "description": "Un boulanger local a fost găsit mort în vechea măcinărie abandonată.",
+      "location": "Măcinăria Veche, Valea Verde, România",
+      "victim": "Ion Popescu, 45, boulanger",
+      "difficulty": "Usor",
+      "id": "F66T4FY"
+    },
+    {
+      "title": "Moartea în Biblioteca Centrală",
+      "description": "În seara de 12 aprilie, Maria Ionescu a fost găsită mortă în Biblioteca Centrală din București. Investigația trebuie să dezvăluie cine a comis crimele.",
+      "location": "Biblioteca Centrală, București",
+      "victim": "Maria Ionescu, 45 ani, bibliotecar",
+      "difficulty": "Usor",
+      "id": "nc1ZNhN"
+    },
+    {
+      "title": "Cazul Bălăneasa",
+      "description": "O femeie de 45 de ani a fost găsită moartă în grădina casei sale, aparent victimei de un atac violent. Investigarea sugerează că ar fi fost un jaf.",
+      "location": "Bălăneasa, satul Războieni, județul Iași",
+      "victim": "Maria Ionescu, 45, proprietara casei",
+      "difficulty": "Usor",
+      "id": "AT8n-59"
+    },
+    {
+      "title": "Misterul de la Casa de Vreme",
+      "description": "Un omagiu tragic în satul mic, unde Maria Ionescu a fost găsită fără viață.",
+      "location": "Casa de Vreme, satul Valea Verde",
+      "victim": "Maria Ionescu",
+      "difficulty": "Usor",
+      "id": "vo1vPme"
     }
   ],
   "evidence": [
@@ -324,6 +372,160 @@
       "clue": "Documentele conțin informații despre o potențială fraudă internă.",
       "caseId": "JqMwMjo",
       "id": "r3hcwmv"
+    },
+    {
+      "name": "Bicicleta de birou",
+      "description": "O bicicletă de birou, scosă din dulap, cu pete de ulei.",
+      "clue": "Pete de ulei corespund cu sculele folosite de mecanic.",
+      "caseId": "NaFOEjl",
+      "id": "U2glZaf"
+    },
+    {
+      "name": "Fotocopie",
+      "description": "Fotocopia unei scrisori de la client, cu un mesaj criptat.",
+      "clue": "Mesajul criptat conține numele unui coleg.",
+      "caseId": "NaFOEjl",
+      "id": "zMf6zt0"
+    },
+    {
+      "name": "Semnătură",
+      "description": "Semnătură falsă pe un document de aprobare.",
+      "clue": "Semnătura nu corespunde cu cea a managerului.",
+      "caseId": "NaFOEjl",
+      "id": "XNofjTj"
+    },
+    {
+      "name": "Jurnalul de bord",
+      "description": "Jurnalul de bord al salii cu data de 12/03/2024.",
+      "clue": "Jurnalul indică că doar trei persoane au intrat în sala în acea zi.",
+      "caseId": "NaFOEjl",
+      "id": "bnAd4W-"
+    },
+    {
+      "name": "Căciulă de aur",
+      "description": "O căciulă de aur găsită pe podea lângă biroul lui Mihai",
+      "clue": "Căciula are semnătura unui tip de căciulă personalizată pe care o poartă doar doi dintre angajați",
+      "caseId": "AsMixYe",
+      "id": "uw18DjL"
+    },
+    {
+      "name": "Fotografie cu semnătura",
+      "description": "Fotografie cu semnătura lui Mihai pe marginea paginii",
+      "clue": "Semnătura este pierdută pe pagina 42, unde se găsește o bucată de hârtie",
+      "caseId": "AsMixYe",
+      "id": "WLpQxR4"
+    },
+    {
+      "name": "Fotografie",
+      "description": "O fotografie cu o amprentă de mână pe o fereastră",
+      "clue": "Amprenta corespunde suspectului 2",
+      "caseId": "F66T4FY",
+      "id": "8IYbgu4"
+    },
+    {
+      "name": "Foaie de hârtie",
+      "description": "Un fragment de chitanță de la un magazin local",
+      "clue": "Data indicată pe chitanță corespunde cu data incidentului",
+      "caseId": "F66T4FY",
+      "id": "dHlnFwj"
+    },
+    {
+      "name": "Buzunar",
+      "description": "Ceas de buzunar cu marcajul timpului",
+      "clue": "Indică ora morții la 10:30",
+      "caseId": "F66T4FY",
+      "id": "P24OkKV"
+    },
+    {
+      "name": "Mănuși de cauciuc",
+      "description": "Mănuși de cauciuc lăsate lângă corp",
+      "clue": "Mărimea se potrivește cu suspectul 3",
+      "caseId": "F66T4FY",
+      "id": "NrOTAhW"
+    },
+    {
+      "name": "Păr",
+      "description": "Un fir de păr găsit pe victima",
+      "clue": "DNA-ul corespunde suspectului 1",
+      "caseId": "F66T4FY",
+      "id": "OmEJH0_"
+    },
+    {
+      "name": "Fotografie cu o mână în mătase",
+      "description": "Un selfie al victimei cu o mână acoperită de o mătase albă",
+      "clue": "Amprentele de la mătase pot fi comparate cu amprentele suspectilor",
+      "caseId": "nc1ZNhN",
+      "id": "njwNn1w"
+    },
+    {
+      "name": "Frunza de carte deteriorată",
+      "description": "O pagină dintr-o carte de istorie aruncată în mod neadecvat pe podea",
+      "clue": "Tinta de pe marginea paginii indică o marcă de scris specifică unui tipar rar",
+      "caseId": "nc1ZNhN",
+      "id": "x-CHqMa"
+    },
+    {
+      "name": "Înregistrare audio a unei discuții",
+      "description": "Un fișier audio găsit pe computerul victimei, cu o conversație strânsă în fundal",
+      "clue": "Vocea din înregistrare pare să fie a unui bărbat tânăr, cu accentul românesc",
+      "caseId": "nc1ZNhN",
+      "id": "w33C8dv"
+    },
+    {
+      "name": "Pălărie de puf",
+      "description": "O pălărie de puf găsită lângă corp",
+      "clue": "Urme de paie și o mică bucată de hârtie cu numărul de telefon al unui suspect",
+      "caseId": "nc1ZNhN",
+      "id": "NsPO45o"
+    },
+    {
+      "name": "Pălăria de piele",
+      "description": "O pălărie de piele maro, cu un mic dublu, găsită lângă corp",
+      "clue": "Posibilă semnătură a agresorului",
+      "caseId": "AT8n-59",
+      "id": "mpQ33Do"
+    },
+    {
+      "name": "Fotografia cu prietenii",
+      "description": "Fotografie de la o petrecere, cu Maria și trei prieteni",
+      "clue": "Identificarea potențialilor suspecți",
+      "caseId": "AT8n-59",
+      "id": "Ai-uO2Q"
+    },
+    {
+      "name": "Foaia de bancă",
+      "description": "Banca de la magazin, cu numărul 12, înregistrat ca plată pentru alimente",
+      "clue": "Poate indica un cumpărător recent",
+      "caseId": "AT8n-59",
+      "id": "vtG5YPF"
+    },
+    {
+      "name": "Cigaretă arsă",
+      "description": "Cigaretă butt găsită lângă corp",
+      "clue": "Brand Viking",
+      "caseId": "vo1vPme",
+      "id": "eAdFP_u"
+    },
+    {
+      "name": "Fotografie",
+      "description": "Fotografie cu Maria și un bărbat necunoscut",
+      "clue": "Timestamp 2019",
+      "caseId": "vo1vPme",
+      "id": "FDyCGxm"
+    },
+    {
+      "name": "Pachet de parfum",
+      "description": "Sticlă de parfum pe jumătate goală",
+      "clue": "Apropiere de parfumul victimă",
+      "caseId": "vo1vPme",
+      "id": "O8kgrDR"
+    },
+    {
+      "name": "Semn de la cheie",
+      "description": "Inel de cheie cu forma unei chei",
+      "clue": "Potrivire cu cheile casei",
+      "caseId": "vo1vPme",
+      "id": "zg2WVU8"
     }
   ],
   "suspects": [
@@ -515,6 +717,96 @@
       "memorie": "Conferința a avut loc în zona hotelului, iar la birou nu a fost nimeni.",
       "caseId": "JqMwMjo",
       "id": "dfMsU0S"
+    },
+    {
+      "name": "Marina Popescu",
+      "description": "Coordinatoare de evenimente, responsabilă de organizarea conferinței.",
+      "alibi": "S-a aflat în zona recepției pe întreaga zi.",
+      "statement": "Nu am scos lumină, am verificat doar decorul.",
+      "memorie": "Nu a observat nimeni să scoată lumină.",
+      "caseId": "NaFOEjl",
+      "id": "ngzAmEL"
+    },
+    {
+      "name": "Marin Ionescu",
+      "description": "Peșterist local",
+      "alibi": "Se aflau pescuind la 9:00",
+      "statement": "Nu am văzut nimeni",
+      "memorie": "Nu am văzut nimeni.",
+      "caseId": "F66T4FY",
+      "id": "1A6vwvF"
+    },
+    {
+      "name": "Andrei Dumitru",
+      "description": "Fost angajat al boulangerului",
+      "alibi": "Se aflau acasă la 9:00",
+      "statement": "Nu mă cunosc cu Ion.",
+      "memorie": "Am văzut un om cu mănuși.",
+      "caseId": "F66T4FY",
+      "id": "9DvWeji"
+    },
+    {
+      "name": "Elena Radu",
+      "description": "Sora boulangerului",
+      "alibi": "Se aflau dormind la 9:00",
+      "statement": "Nu am sălbădit",
+      "memorie": "Mă simt nevinovată.",
+      "caseId": "F66T4FY",
+      "id": "8s53Mes"
+    },
+    {
+      "name": "Ion Popescu",
+      "description": "Bibliotecar la Biblioteca Centrală, 38 de ani",
+      "alibi": "A fost în biroul de arhivă între 14:30 și 15:30, confirmat de colegii săi",
+      "statement": "Nu a văzut nimeni și susține că a lucrat la documente",
+      "memorie": "Își amintește că a văzut o pălărie de puf pe biroul său, dar nu a spus nimic",
+      "caseId": "nc1ZNhN",
+      "id": "pC6c3Pe"
+    },
+    {
+      "name": "Elena Radu",
+      "description": "Studentă la Universitatea București, 22 de ani",
+      "alibi": "A fost la bibliotecă cu un grup de colegi pentru o sesiune de studiu, confirmat de fotografii",
+      "statement": "A spus că a ajuns târziu și că a rămas în bibliotecă pentru a studia",
+      "memorie": "Își amintește că a văzut o fotografie cu o mână în mătase în zona de lectură",
+      "caseId": "nc1ZNhN",
+      "id": "iv4-Q8W"
+    },
+    {
+      "name": "Adrian Dumitrescu",
+      "description": "Fost angajat la Biblioteca Centrală, 45 de ani",
+      "alibi": "A fost la un eveniment de caritate în oraș, confirmat de bilete și testimonii",
+      "statement": "Nu a avut legătură cu biblioteca în acea noapte",
+      "memorie": "Își amintește că a văzut o frunză de carte deteriorată pe podea, dar a ignorat-o",
+      "caseId": "nc1ZNhN",
+      "id": "OnFhy0e"
+    },
+    {
+      "name": "Vasile Marin",
+      "description": "Ex-soț, divorțat",
+      "alibi": "În călătorie",
+      "statement": "Am fost în oraș",
+      "memorie": "A văzut suspectul la petrecere",
+      "caseId": "vo1vPme",
+      "id": "qZU6Ac3"
+    },
+    {
+      "name": "Ion Popescu",
+      "description": "Vecin, cunoscut pentru conflicte",
+      "alibi": "La serviciu",
+      "statement": "Nu am avut nicio legătură cu ea",
+      "memorie": "A auzit strigăte",
+      "caseId": "vo1vPme",
+      "id": "iJiOdOo"
+    },
+    {
+      "name": "Ana Georgescu",
+      "description": "Prietenă, geloasă",
+      "alibi": "Acasă",
+      "statement": "Am dormit",
+      "memorie": "A văzut-o la petrecere",
+      "caseId": "vo1vPme",
+      "id": "YqYyq8q"
     }
   ],
   "timeline": [
@@ -673,6 +965,96 @@
       "event": "O siluetă neidentificată intră în biroul directorului, apoi se îndepărtează.",
       "caseId": "JqMwMjo",
       "id": "vumLKNw"
+    },
+    {
+      "time": "11:00",
+      "event": "Poliția soseste.",
+      "caseId": "F66T4FY",
+      "id": "sMn1TGz"
+    },
+    {
+      "time": "08:00",
+      "event": "Victima pregătește micul dejun.",
+      "caseId": "F66T4FY",
+      "id": "82_hJ1H"
+    },
+    {
+      "time": "09:00",
+      "event": "Suspectul 1 pescuiește.",
+      "caseId": "F66T4FY",
+      "id": "WBKkV4y"
+    },
+    {
+      "time": "12:00",
+      "event": "Suspectul 2 se întoarce acasă.",
+      "caseId": "F66T4FY",
+      "id": "ho7QTZO"
+    },
+    {
+      "time": "10:30",
+      "event": "Victima găsită moartă.",
+      "caseId": "F66T4FY",
+      "id": "KrKxpIp"
+    },
+    {
+      "time": "14:00",
+      "event": "Maria își închide biroul și se pregătește să plece",
+      "caseId": "nc1ZNhN",
+      "id": "WK2J532"
+    },
+    {
+      "time": "14:30",
+      "event": "Ultima apariție a victimei, observată de colegi",
+      "caseId": "nc1ZNhN",
+      "id": "UVMmAfK"
+    },
+    {
+      "time": "15:00",
+      "event": "Telefonul de la biroul victimei recepționat, cu un mesaj de avertizare",
+      "caseId": "nc1ZNhN",
+      "id": "qId1EZK"
+    },
+    {
+      "time": "16:00",
+      "event": "Interogarea suspectilor în sala de interogatori",
+      "caseId": "nc1ZNhN",
+      "id": "a8P399G"
+    },
+    {
+      "time": "15:30",
+      "event": "Corpul victimei găsit în zona de lectură",
+      "caseId": "nc1ZNhN",
+      "id": "QMlqxiQ"
+    },
+    {
+      "time": "20:00",
+      "event": "Maria pleacă de la petrecere",
+      "caseId": "vo1vPme",
+      "id": "xcn_rDW"
+    },
+    {
+      "time": "21:00",
+      "event": "Poliția soseste",
+      "caseId": "vo1vPme",
+      "id": "6lWf8_6"
+    },
+    {
+      "time": "20:30",
+      "event": "Corpul găsit de vecin",
+      "caseId": "vo1vPme",
+      "id": "Q2G2pW3"
+    },
+    {
+      "time": "22:00",
+      "event": "Colectarea declarațiilor",
+      "caseId": "vo1vPme",
+      "id": "ZMVBtrp"
+    },
+    {
+      "time": "23:00",
+      "event": "Colectarea probelor",
+      "caseId": "vo1vPme",
+      "id": "O2Ngde7"
     }
   ],
   "scores": []
