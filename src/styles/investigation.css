@@ -183,6 +183,40 @@
 
 
 
+.suspect-personality {
+    background: rgba(230, 57, 70, 0.06);
+    border: 1px solid rgba(230, 57, 70, 0.18);
+    border-left: 3px solid #e63946;
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin-top: 16px;
+}
+
+    .suspect-personality strong {
+        display: block;
+        color: #f87171;
+        font-size: 13px;
+        margin-bottom: 7px;
+    }
+
+    .suspect-personality p {
+        color: #d4d4d8;
+    }
+
+    .suspect-personality .suspect-speech span {
+        color: #a1a1aa;
+        font-weight: bold;
+    }
+
+    .suspect-personality .suspect-hint {
+        margin-top: 10px;
+        font-size: 12px;
+        color: #a1a1aa;
+        font-style: italic;
+    }
+
+
+
 .timeline {
     position: relative;
     display: flex;

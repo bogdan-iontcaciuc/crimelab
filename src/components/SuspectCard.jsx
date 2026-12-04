@@ -12,6 +12,22 @@ function SuspectCard({ suspect, isInterrogated = false, onInterrogate }) {
 
                 <p>{suspect.description}</p>
 
+                {(suspect.personality || suspect.speech) && (
+                    <div className="suspect-personality">
+                        <strong>Personalitate:</strong>
+                        {suspect.personality && <p>{suspect.personality}</p>}
+                        {suspect.speech && (
+                            <p className="suspect-speech">
+                                <span>Stil:</span> {suspect.speech}
+                            </p>
+                        )}
+                        <p className="suspect-hint">
+                            Ajustează-ți tonul interogatoriului la personalitatea
+                            sa pentru a câștiga încredere.
+                        </p>
+                    </div>
+                )}
+
                 <div className="suspect-alibi">
                     <strong>Alibi:</strong>
                     <p>{suspect.alibi}</p>
